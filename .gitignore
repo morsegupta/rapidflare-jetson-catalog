@@ -16,3 +16,4 @@ venv/
 
 # Generated catalog IS committed
 !output/*.xlsx
+.pytest_cache/
