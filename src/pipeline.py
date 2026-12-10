@@ -14,6 +14,7 @@ import zipfile
 from collections import Counter
 from pathlib import Path, PurePosixPath
 
+from .agent_md import write_agent_markdown
 from .catalog import build_catalog
 from .extract import FileExtraction, extract_file, file_prefix, product_id_from_filename
 from .qa import run_all
@@ -90,6 +91,8 @@ def run(input_path: Path, output: Path, csv_dir: Path | None = None
     csv_dir = csv_dir or default_csv_dir(output)
     written = write_agent_csvs(csv_dir, cat, flags)
     log.info("Wrote %d agent CSVs to %s", len(written), csv_dir)
+    md = write_agent_markdown(csv_dir / "catalog_for_agent.md", cat, flags)
+    log.info("Wrote %s", md)
     return extractions, flags, cat
 
 
@@ -119,7 +122,7 @@ def main(argv=None) -> int:
     print(f"Products: {len(cat.products)}  Table spec rows: {table_rows}  Specs_Long rows: {len(cat.specs_long)}")
     print(f"QA flags: error={sev.get('error', 0)} warn={sev.get('warn', 0)} info={sev.get('info', 0)}")
     print(f"Output: {args.output}")
-    print(f"Agent CSVs: {csv_dir}/")
+    print(f"Agent CSVs + catalog_for_agent.md: {csv_dir}/")
     if failed:
         print("FAILED:", ", ".join(failed))
     if args.strict and (failed or sev.get("error", 0)):

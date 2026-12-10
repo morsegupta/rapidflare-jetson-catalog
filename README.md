@@ -25,13 +25,13 @@ Flags:
 
 The run ends with a console summary: files OK/failed, row counts and flags by severity.
 
-Each run also writes agent-ready CSVs to `output/agent_knowledge/` (override with `--csv-dir`). See [Agent CSVs](#agent-csvs).
+Each run also writes agent-ready CSVs and `catalog_for_agent.md` to `output/agent_knowledge/` (override with `--csv-dir`). See [Agent CSVs and Markdown](#agent-csvs-and-markdown).
 
 Tests:
 - With PDFs in `data/raw/`, the tests rebuild the catalog and also check that the three extraction strategies agree on every file.
 - On a fresh clone without PDFs, they run against the committed xlsx. The PDF-only tests are skipped.
 
-Current result: 20/20 files OK, 466/466 table rows, 0 errors, 5 warnings, 19 info flags. 152 tests pass.
+Current result: 20/20 files OK, 466/466 table rows, 0 errors, 5 warnings, 19 info flags. 160 tests pass.
 
 ## End-to-end workflow
 
@@ -58,6 +58,7 @@ flowchart TD
     CAT --> QA["qa.py<br/>row counts, summary vs table, logic, data smells"]
     QA --> XL["writer.py -> output/jetson_catalog.xlsx (9 sheets)"]
     QA --> CSV["writer.py -> output/agent_knowledge/*.csv<br/>(5 sheets + Column_Dictionary)"]
+    QA --> MD["agent_md.py -> output/agent_knowledge/catalog_for_agent.md"]
 ```
 
 ## Catalog format and why
@@ -85,7 +86,7 @@ Design rules:
 - **Numeric whitelist.** Numbers are only parsed for attributes typed numeric in [`src/schema.py`](src/schema.py). For example, `5 ~ 500 Hz` inside a vibration rating stays text.
 - **Summary facts.** Facts taken from the summary paragraph go only in `summary__*` columns, so they can't overwrite a table value. They are marked `summary_regex`.
 
-## Agent CSVs
+## Agent CSVs and Markdown
 
 `output/agent_knowledge/` holds the agent-facing data as plain CSV, so it can be uploaded to a Claude Project or loaded by any tool without Excel:
 
@@ -104,6 +105,14 @@ Format:
 - Booleans are written as `TRUE` / `FALSE`.
 
 The CSVs come from the same in-memory data as the workbook in the same run. `tests/test_csv.py` checks that every cell matches the xlsx.
+
+`catalog_for_agent.md` is the same data as one Markdown document, for an agent knowledge base that reads text better than tables:
+- **One section per product:** name, category, manufacturer, platform and lifecycle ("not stated" when blank), then the summary paragraph.
+- **A spec table per product** with attribute, value (verbatim), mode (base/super), source file and page. It covers all 466 table rows plus the 20 summary-regex values, which are marked `(summary)`.
+- **The Compatibility rows**, with `match_note`.
+- **The QA flags** of severity `warn` and `info`.
+
+It has no timestamp, and products and rows keep catalog order, so the same input gives a byte-identical file. `tests/test_agent_md.py` checks completeness against Specs_Long, the Compatibility and QA tables, the `(summary)` marking and pipe escaping.
 
 ## Fallback strategy
 
@@ -196,12 +205,14 @@ src/
   summary.py    summary regex extractor + numbers for the cross-check
   qa.py         QA checks (never modify data)
   writer.py     openpyxl workbook writer + agent CSV export
+  agent_md.py   catalog_for_agent.md renderer
 tests/
   test_normalize.py  one test per edge case in the brief
   test_extract.py    A == B == C on all 20 files, split tables, zip input, bad file
   test_golden.py     hand-verified values + source pages, counts, invariants
   test_csv.py        agent CSVs match the workbook cell for cell
+  test_agent_md.py   catalog_for_agent.md is complete and deterministic
 output/jetson_catalog.xlsx   the generated catalog (committed)
-output/agent_knowledge/      the same data as UTF-8 CSVs for the demo agent (committed)
+output/agent_knowledge/      the same data as UTF-8 CSVs + catalog_for_agent.md for the demo agent (committed)
 data/raw/                    datasheet PDFs (gitignored, not committed)
 ```
