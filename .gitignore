@@ -1,0 +1,18 @@
+# Datasheets (never committed)
+data/raw/*
+!data/raw/.gitkeep
+*.zip
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / secrets
+.DS_Store
+.env
+
+# Generated catalog IS committed
+!output/*.xlsx
