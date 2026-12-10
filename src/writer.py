@@ -16,7 +16,7 @@ HEADER_FILL = PatternFill("solid", fgColor="1F4E78")
 
 QA_COLUMNS = ["severity", "product_id", "check", "detail", "source_file", "source_page"]
 COMPAT_COLUMNS = ["product_id", "product_name", "category", "relation", "compatible_with",
-                  "modules_in_family", "module_in_catalog", "source"]
+                  "catalog_modules_in_same_family", "module_in_catalog", "match_note", "source"]
 RUN_LOG_COLUMNS = ["file", "sha256", "pages", "rows_extracted", "expected_rows", "rows_by_strategy",
                    "strategy_used_per_page", "status", "warnings_count", "run_timestamp", "pipeline_version"]
 
@@ -65,7 +65,9 @@ def write_workbook(path: Path, cat: Catalog, flags: list[dict], run_log: list[di
          "summary_regex = regex on the summary paragraph; derived = computed from other values."],
         ["Modules_View / Systems_View: Products filtered to System-on-Modules / everything else, empty columns removed."],
         ["Specs_Long: one row per extracted spec (the audit trail and source of truth), verbatim value plus parsed numbers."],
-        ["Compatibility: product -> compatible module family / module, with the catalog's modules in that family."],
+        ["Compatibility: product -> compatible module family / module. catalog_modules_in_same_family lists the "
+         "catalog's System-on-Modules in that family; match_note says whether the exact module has a datasheet here, "
+         "and warns when a partner system's memory differs from every catalog module in its family."],
         ["QA_Flags: automatic checks (error / warn / info). Data is never silently corrected."],
         ["Run_Log: one row per input file: hash, pages, rows per strategy, status."],
         ["Super mode: columns ending in _super (or power_super_*) hold the 'Super mode' figure; base columns hold the base figure."],

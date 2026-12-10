@@ -272,26 +272,64 @@ def build_catalog(extractions: list[FileExtraction]) -> Catalog:
         cat.sources.append({c: b.s.get(c) for c in cols})
         cat.specs_long.extend({c: row.get(c) for c in SPECS_LONG_COLUMNS} for row in b.long)
 
-    # Compatibility: one row per (product, family / module)
-    soms = [p for p in cat.products if p.get("category") == "System-on-Module"]
-    names = {norm_key(p["product_name"]): p["product_name"] for p in cat.products if p.get("product_name")}
-    for p, s in zip(cat.products, cat.sources):
+    cat.compatibility = build_compatibility(cat.products, cat.sources)
+    return cat
+
+
+def _gb(x) -> str:
+    return f"{clean_num(x)}"
+
+
+def build_compatibility(products: list[dict], sources: list[dict]) -> list[dict]:
+    """One row per (product, compatible module family / specific module).
+
+    catalog_modules_in_same_family: the catalog's System-on-Modules in that family.
+    match_note: for a module, whether that exact module has a datasheet here; for a
+    family on a partner system, a warning when the system's memory differs from
+    every catalog module in the family (i.e. it likely ships another variant)."""
+    soms = [p for p in products if p.get("category") == "System-on-Module"]
+    names = {norm_key(p["product_name"]): p for p in products if p.get("product_name")}
+
+    def family_members(family: str) -> list[dict]:
+        return [m for m in soms
+                if norm_key(family) in [norm_key(x) for x in _split_list(m.get("compute_module_families") or "")]]
+
+    out = []
+    for p, s in zip(products, sources):
+        fams = _split_list(p.get("compute_module_families") or "")
         for rel, col in (("module_family", "compute_module_families"), ("module", "compute_modules")):
             if not p.get(col):
                 continue
             for item in _split_list(p[col]):
+                note = None
                 if rel == "module_family":
-                    in_fam = [m["product_name"] for m in soms
-                              if norm_key(item) in [norm_key(x) for x in _split_list(m.get("compute_module_families") or "")]]
-                    detail = "; ".join(in_fam)
-                    in_cat = bool(in_fam)
+                    members = family_members(item)
+                    same_family = "; ".join(m["product_name"] for m in members)
+                    in_cat = bool(members)
+                    mem = p.get("memory_gb")
+                    mem_known = [m for m in members if m.get("memory_gb") is not None]
+                    if (p.get("category") == "Partner System" and mem is not None and mem_known
+                            and all(m["memory_gb"] != mem for m in mem_known)):
+                        note = (f"Family match only. The system's memory ({_gb(mem)} GB) suggests a different "
+                                f"variant than the catalog module(s)")
                 else:
-                    detail = names.get(norm_key(item), "")
-                    in_cat = bool(detail)
-                cat.compatibility.append({
+                    exact = names.get(norm_key(item))
+                    in_cat = bool(exact and exact.get("category") == "System-on-Module")
+                    members = [m for f in fams for m in family_members(f)]
+                    same_family = "; ".join(dict.fromkeys(m["product_name"] for m in members)) or None
+                    if in_cat:
+                        note = f"{item}: datasheet in catalog"
+                    else:
+                        note = f"{item}: no datasheet in catalog"
+                        variants = [f"{_gb(m['memory_gb'])}GB" for m in members if m.get("memory_gb") is not None]
+                        if len(variants) == 1:
+                            note += f"; the {variants[0]} variant is a different SKU"
+                        elif variants:
+                            note += f"; the {', '.join(variants)} variants are different SKUs"
+                out.append({
                     "product_id": p["product_id"], "product_name": p["product_name"], "category": p.get("category"),
                     "relation": rel, "compatible_with": item,
-                    "modules_in_family": detail if rel == "module_family" else None,
-                    "module_in_catalog": in_cat, "source": s.get(col),
+                    "catalog_modules_in_same_family": same_family or None,
+                    "module_in_catalog": in_cat, "match_note": note, "source": s.get(col),
                 })
-    return cat
+    return out

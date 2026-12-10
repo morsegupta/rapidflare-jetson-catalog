@@ -131,7 +131,45 @@ def test_views(wb):
 def test_compatibility_orin_nx(wb):
     rows = [r for r in wb["Compatibility"] if r["compatible_with"] == "Jetson Orin NX"]
     assert AETINA in {r["product_id"] for r in rows}
-    assert all("Jetson Orin NX 16GB" in (r["modules_in_family"] or "") for r in rows)
+    assert all("Jetson Orin NX 16GB" in (r["catalog_modules_in_same_family"] or "") for r in rows)
+
+
+def _compat(wb, pid, rel):
+    return [r for r in wb["Compatibility"] if r["product_id"] == pid and r["relation"] == rel]
+
+
+def test_compatibility_match_note_aetina(wb):
+    (mod,) = _compat(wb, AETINA, "module")
+    assert mod["compatible_with"] == "Jetson Orin NX 8GB"
+    assert mod["module_in_catalog"] is False
+    assert mod["match_note"] == "Jetson Orin NX 8GB: no datasheet in catalog; the 16GB variant is a different SKU"
+    (fam,) = _compat(wb, AETINA, "module_family")
+    assert fam["catalog_modules_in_same_family"] == "Jetson Orin NX 16GB"
+    assert fam["match_note"] == ("Family match only. The system's memory (8 GB) suggests a different "
+                                 "variant than the catalog module(s)")
+
+
+def test_compatibility_match_note_vecow(wb):
+    assert _compat(wb, VECOW, "module") == []          # Vecow lists no specific module
+    (fam,) = _compat(wb, VECOW, "module_family")
+    assert fam["compatible_with"] == "Jetson Xavier NX"
+    assert fam["catalog_modules_in_same_family"] == "Jetson Xavier NX 16GB"
+    assert fam["match_note"] == ("Family match only. The system's memory (8 GB) suggests a different "
+                                 "variant than the catalog module(s)")
+
+
+def test_compatibility_no_note_when_memory_matches(wb):
+    for pid in (NEOUSYS, SEEED):
+        (fam,) = _compat(wb, pid, "module_family")
+        assert fam["match_note"] is None
+        (mod,) = _compat(wb, pid, "module")
+        assert mod["module_in_catalog"] is True and mod["match_note"].endswith(": datasheet in catalog")
+
+
+def test_family_memory_mismatch_flags(wb):
+    flagged = {f["product_id"] for f in wb["QA_Flags"] if f["check"] == "family_memory_mismatch"}
+    assert flagged == {AETINA, VECOW}
+    assert all(f["severity"] == "info" for f in wb["QA_Flags"] if f["check"] == "family_memory_mismatch")
 
 
 def test_run_log(wb):

@@ -29,7 +29,7 @@ Tests:
 - With PDFs in `data/raw/`, the tests rebuild the catalog and also check that the three extraction strategies agree on every file.
 - On a fresh clone without PDFs, they run against the committed xlsx. The PDF-only tests are skipped.
 
-Current result: 20/20 files OK, 466/466 table rows, 0 errors, 5 warnings, 17 info flags. 140 tests pass.
+Current result: 20/20 files OK, 466/466 table rows, 0 errors, 5 warnings, 19 info flags. 144 tests pass.
 
 ## End-to-end workflow
 
@@ -68,7 +68,7 @@ The catalog is one `.xlsx` file. Its sheets, in order:
 | Products_Sources | Same shape as Products. Each cell holds the source of the matching value: `file \| p.N \| method` or `derived: <rule>`. | "Where is this in the datasheet" becomes a cell lookup. Provenance for every value, readable by an agent. |
 | Modules_View / Systems_View | Products split into SoMs vs systems/kits, with empty columns dropped. | The two product worlds have different specs. Each view only shows columns that apply. |
 | Specs_Long | One row per extracted spec: 466 table rows + 20 summary rows. Verbatim value plus parsed num/min/max/unit, page, method, confidence. | The audit trail and source of truth. Nothing is lost here, even attributes the schema doesn't know. |
-| Compatibility | One row per product × compatible module family/module, plus the catalog's SoMs in that family. | Answers "which systems can run an Orin NX?" without string matching. |
+| Compatibility | One row per product × compatible module family/module. `catalog_modules_in_same_family` lists the catalog's SoMs in that family. `match_note` says whether the exact module has a datasheet here, and warns when a partner system's memory differs from every catalog module in its family. | Answers "which systems can run an Orin NX?" without string matching, and keeps the agent from equating a family match with an exact module match. |
 | QA_Flags | severity / product / check / detail / file / page | The agent can warn about EOL parts, gaps and inconsistencies instead of hiding them. |
 | Run_Log | Per file: sha256, pages, rows per strategy (A/B/C), expected rows, status. Plus the timestamp and version. | Reproducibility. This is the only sheet with a timestamp. |
 
@@ -146,6 +146,7 @@ All of these are raised automatically in QA_Flags.
 - **Summaries quote Super-mode numbers.** Orin NX ("157 TOPS"), Orin Nano ("67 TOPS", "7–25W", "102 GB/s") and Aetina ("117 TOPS") all match the `_super` columns, not the base ones. An agent answering from the summary alone would overstate base performance. *(info)*
 - **Jetson Nano, TX2, IGX T5000 and IGX Thor DK Mini have no INT8 TOPS row.** Their TOPS cells are blank, not 0. Nano and TX2 publish FP32 (and FP16 in the summary). The IGX parts publish FP4 TFLOPS. *(info)*
 - **Some modules are missing from the catalog.** Aetina ships "Jetson Orin NX 8GB", but only the 16GB is in the catalog. The IGX Orin module family has no SoM datasheet. *(info)*
+- **Family matches that are not variant matches.** Aetina (8 GB, Orin NX family) and Vecow EAC-2100 (8 GB, Xavier NX family) have less memory than the only catalog module in their family (16 GB each). They most likely ship the 8GB variant, which has no datasheet here, so the catalog module's specs should not be quoted for them. *(info)*
 - Not flagged, but worth knowing:
   - Orin Nano 8GB and the Orin Nano Super DK have a Super-mode FP32 figure but no base FP32 figure.
   - Orin NX 16GB has the same memory bandwidth in base and Super mode (102 GB/s).

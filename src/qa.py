@@ -139,12 +139,16 @@ def check_smells(cat: Catalog) -> list[dict]:
                              + (f"; available: {', '.join(other)}" if other else ""), f))
     for r in cat.compatibility:
         if r["relation"] == "module" and not r["module_in_catalog"]:
-            out.append(_flag("info", r["product_id"], "module_not_in_catalog",
-                             f"Compatible module '{r['compatible_with']}' has no datasheet in this catalog",
+            out.append(_flag("info", r["product_id"], "module_not_in_catalog", r["match_note"],
                              None, _page(r["source"])))
-        if r["relation"] == "module_family" and not r["modules_in_family"]:
+        if r["relation"] == "module_family" and not r["catalog_modules_in_same_family"]:
             out.append(_flag("info", r["product_id"], "family_not_in_catalog",
                              f"No System-on-Module of family '{r['compatible_with']}' in this catalog",
+                             None, _page(r["source"])))
+        if r["relation"] == "module_family" and r["match_note"]:
+            out.append(_flag("info", r["product_id"], "family_memory_mismatch",
+                             f"{r['compatible_with']}: {r['match_note']} "
+                             f"(catalog: {r['catalog_modules_in_same_family']})",
                              None, _page(r["source"])))
     return out
 
