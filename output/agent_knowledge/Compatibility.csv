@@ -1,0 +1,24 @@
+product_id,product_name,category,relation,compatible_with,catalog_modules_in_same_family,module_in_catalog,match_note,source
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Partner System,module_family,Jetson Nano,Jetson Nano,TRUE,,AI_Blox_Blox_MX1010_1_datasheet.pdf | p.2 | table
+aetina-aib-mn33-s1,AIB-MN33-S1,Partner System,module_family,Jetson Orin NX,Jetson Orin NX 16GB,TRUE,Family match only. The system's memory (8 GB) suggests a different variant than the catalog module(s),Aetina_AIB_MN33_S1_datasheet.pdf | p.2 | table
+aetina-aib-mn33-s1,AIB-MN33-S1,Partner System,module,Jetson Orin NX 8GB,Jetson Orin NX 16GB,FALSE,Jetson Orin NX 8GB: no datasheet in catalog; the 16GB variant is a different SKU,Aetina_AIB_MN33_S1_datasheet.pdf | p.2 | table
+nvidia-igx-orin-700,IGX Orin 700,Board Kit,module_family,IGX Orin,,FALSE,,NVIDIA_IGX_Orin_700_datasheet.pdf | p.1 | table
+nvidia-igx-t5000,IGX T5000,System-on-Module,module_family,IGX Thor,IGX T5000,TRUE,,NVIDIA_IGX_T5000_datasheet.pdf | p.1 | table
+nvidia-igx-thor-developer-kit-mini,IGX Thor Developer Kit Mini,Developer Kit,module_family,IGX Thor,IGX T5000,TRUE,,NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf | p.1 | table
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,System-on-Module,module_family,Jetson AGX Orin,Jetson AGX Orin 32GB; Jetson AGX Orin 64GB; Jetson AGX Orin Industrial,TRUE,,NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf | p.1 | table
+nvidia-jetson-agx-orin-64gb,Jetson AGX Orin 64GB,System-on-Module,module_family,Jetson AGX Orin,Jetson AGX Orin 32GB; Jetson AGX Orin 64GB; Jetson AGX Orin Industrial,TRUE,,NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf | p.1 | table
+nvidia-jetson-agx-orin-industrial,Jetson AGX Orin Industrial,System-on-Module,module_family,Jetson AGX Orin,Jetson AGX Orin 32GB; Jetson AGX Orin 64GB; Jetson AGX Orin Industrial,TRUE,,NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf | p.1 | table
+nvidia-jetson-agx-thor-t5000,Jetson AGX Thor T5000,System-on-Module,module_family,Jetson Thor,Jetson AGX Thor T5000; Jetson T4000,TRUE,,NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf | p.1 | table
+nvidia-jetson-agx-xavier-32gb,Jetson AGX Xavier 32GB,System-on-Module,module_family,Jetson AGX Xavier,Jetson AGX Xavier 32GB,TRUE,,NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf | p.1 | table
+nvidia-jetson-nano,Jetson Nano,System-on-Module,module_family,Jetson Nano,Jetson Nano,TRUE,,NVIDIA_Jetson_Nano_datasheet.pdf | p.1 | table
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,System-on-Module,module_family,Jetson Orin NX,Jetson Orin NX 16GB,TRUE,,NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf | p.1 | table
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,System-on-Module,module_family,Jetson Orin Nano,Jetson Orin Nano 8GB,TRUE,,NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf | p.1 | table
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Developer Kit,module_family,Jetson Orin Nano,Jetson Orin Nano 8GB,TRUE,,NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf | p.1 | table
+nvidia-jetson-t4000,Jetson T4000,System-on-Module,module_family,Jetson Thor,Jetson AGX Thor T5000; Jetson T4000,TRUE,,NVIDIA_Jetson_T4000_datasheet.pdf | p.1 | table
+nvidia-jetson-tx2,Jetson TX2,System-on-Module,module_family,Jetson TX2,Jetson TX2,TRUE,,NVIDIA_Jetson_TX2_datasheet.pdf | p.1 | table
+nvidia-jetson-xavier-nx-16gb,Jetson Xavier NX 16GB,System-on-Module,module_family,Jetson Xavier NX,Jetson Xavier NX 16GB,TRUE,,NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf | p.1 | table
+neousys-nru-120s,NRU-120S,Partner System,module_family,Jetson AGX Xavier,Jetson AGX Xavier 32GB,TRUE,,Neousys_NRU_120S_datasheet.pdf | p.2 | table
+neousys-nru-120s,NRU-120S,Partner System,module,Jetson AGX Xavier 32GB,Jetson AGX Xavier 32GB,TRUE,Jetson AGX Xavier 32GB: datasheet in catalog,Neousys_NRU_120S_datasheet.pdf | p.2 | table
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Partner System,module_family,Jetson Xavier NX,Jetson Xavier NX 16GB,TRUE,,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf | p.2 | table
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Partner System,module,Jetson Xavier NX 16GB,Jetson Xavier NX 16GB,TRUE,Jetson Xavier NX 16GB: datasheet in catalog,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf | p.2 | table
+vecow-eac-2100,EAC-2100,Partner System,module_family,Jetson Xavier NX,Jetson Xavier NX 16GB,TRUE,Family match only. The system's memory (8 GB) suggests a different variant than the catalog module(s),Vecow_EAC_2100_datasheet.pdf | p.2 | table

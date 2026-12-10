@@ -1,0 +1,25 @@
+severity,product_id,check,detail,source_file,source_page
+warn,ai-blox-blox-mx1010-1,shock_equals_vibration,Shock Rating and Vibration Rating have identical text ('EN 60068-2-6/EN 60068-2-27'); likely a copy error,AI_Blox_Blox_MX1010_1_datasheet.pdf,1
+warn,nvidia-igx-orin-700,no_power_in_table,No Power row in the spec table. Summary says: 'up to 125 W without dGPU'.,NVIDIA_IGX_Orin_700_datasheet.pdf,
+warn,nvidia-igx-thor-developer-kit-mini,kit_form_factor_is_module,"Developer Kit has Form Factor '699-pin B2B (100x87mm)': form factor likely describes the module, not the kit",NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf,1
+warn,nvidia-jetson-orin-nano-super-developer-kit,kit_form_factor_is_module,"Developer Kit has Form Factor '260-pin SO-DIMM (69.6x45mm)': form factor likely describes the module, not the kit",NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1
+warn,seeed-studio-recomputer-industrial-j2012,fanless_needs_airflow,Cooling = 'Fanless' but Operating Temp Condition = 'Requires airflow',Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1
+info,aetina-aib-mn33-s1,family_memory_mismatch,Jetson Orin NX: Family match only. The system's memory (8 GB) suggests a different variant than the catalog module(s) (catalog: Jetson Orin NX 16GB),Aetina_AIB_MN33_S1_datasheet.pdf,2
+info,aetina-aib-mn33-s1,module_not_in_catalog,Jetson Orin NX 8GB: no datasheet in catalog; the 16GB variant is a different SKU,Aetina_AIB_MN33_S1_datasheet.pdf,2
+info,aetina-aib-mn33-s1,summary_uses_super_mode,"Summary '117 TOPS' matches the Super-mode value (ai_perf_tops_super), not the base value",Aetina_AIB_MN33_S1_datasheet.pdf,1
+info,neousys-nru-120s,lifecycle_eol,Lifecycle Status = EOL: warn customers before recommending,Neousys_NRU_120S_datasheet.pdf,2
+info,nvidia-igx-orin-700,family_not_in_catalog,No System-on-Module of family 'IGX Orin' in this catalog,NVIDIA_IGX_Orin_700_datasheet.pdf,1
+info,nvidia-igx-orin-700,summary_only_fact,Summary states '125 W' (power W); the table has no power W value to compare,NVIDIA_IGX_Orin_700_datasheet.pdf,1
+info,nvidia-igx-t5000,no_int8_tops,"No 'Max AI Performance (TOPS)' row (left blank, not 0); available: fp4_tflops",NVIDIA_IGX_T5000_datasheet.pdf,
+info,nvidia-igx-thor-developer-kit-mini,no_int8_tops,"No 'Max AI Performance (TOPS)' row (left blank, not 0); available: fp4_tflops",NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf,
+info,nvidia-jetson-nano,no_int8_tops,"No 'Max AI Performance (TOPS)' row (left blank, not 0); available: fp32_tflops",NVIDIA_Jetson_Nano_datasheet.pdf,
+info,nvidia-jetson-orin-nano-8gb,summary_uses_super_mode,"Summary '102 GB/s' matches the Super-mode value (memory_bw_gbps_super), not the base value",NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1
+info,nvidia-jetson-orin-nano-8gb,summary_uses_super_mode,"Summary '67 INT8 TOPS' matches the Super-mode value (ai_perf_tops_super), not the base value",NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1
+info,nvidia-jetson-orin-nano-8gb,summary_uses_super_mode,"Summary '7–25W' matches the Super-mode value (power_super_max_w), not the base value",NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1
+info,nvidia-jetson-orin-nano-super-developer-kit,summary_uses_super_mode,"Summary '67 TOPS' matches the Super-mode value (ai_perf_tops_super), not the base value",NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1
+info,nvidia-jetson-orin-nx-16gb,summary_uses_super_mode,"Summary '10–40W' matches the Super-mode value (power_super_max_w), not the base value",NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1
+info,nvidia-jetson-orin-nx-16gb,summary_uses_super_mode,"Summary '157 INT8 TOPS' matches the Super-mode value (ai_perf_tops_super), not the base value",NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1
+info,nvidia-jetson-tx2,lifecycle_eol,Lifecycle Status = EOL: warn customers before recommending,NVIDIA_Jetson_TX2_datasheet.pdf,1
+info,nvidia-jetson-tx2,no_int8_tops,"No 'Max AI Performance (TOPS)' row (left blank, not 0); available: fp32_tflops",NVIDIA_Jetson_TX2_datasheet.pdf,
+info,seeed-studio-recomputer-industrial-j2012,lifecycle_eol,Lifecycle Status = EOL: warn customers before recommending,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,2
+info,vecow-eac-2100,family_memory_mismatch,Jetson Xavier NX: Family match only. The system's memory (8 GB) suggests a different variant than the catalog module(s) (catalog: Jetson Xavier NX 16GB),Vecow_EAC_2100_datasheet.pdf,2

@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import re
 
-from .normalize import norm_text, to_number
+from .normalize import clean_num, norm_text, to_number
 
 _PRICE = re.compile(r"\$\s?(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)")
 _PN = re.compile(r"\b(\d{3}-\d{5}-\d{4}-\d{3})\b")
@@ -41,7 +41,7 @@ def extract_summary_facts(summary: str) -> dict[str, object]:
         return out
     m = _PRICE.search(s)
     if m:
-        out["summary__price_usd"] = to_number(m.group(1))
+        out["summary__price_usd"] = clean_num(to_number(m.group(1)))
     pns = list(dict.fromkeys(_PN.findall(s)))
     if pns:
         out["summary__part_numbers"] = "; ".join(pns)

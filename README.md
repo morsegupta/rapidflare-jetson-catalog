@@ -25,11 +25,13 @@ Flags:
 
 The run ends with a console summary: files OK/failed, row counts and flags by severity.
 
+Each run also writes agent-ready CSVs to `output/agent_knowledge/` (override with `--csv-dir`). See [Agent CSVs](#agent-csvs).
+
 Tests:
 - With PDFs in `data/raw/`, the tests rebuild the catalog and also check that the three extraction strategies agree on every file.
 - On a fresh clone without PDFs, they run against the committed xlsx. The PDF-only tests are skipped.
 
-Current result: 20/20 files OK, 466/466 table rows, 0 errors, 5 warnings, 19 info flags. 144 tests pass.
+Current result: 20/20 files OK, 466/466 table rows, 0 errors, 5 warnings, 19 info flags. 152 tests pass.
 
 ## End-to-end workflow
 
@@ -55,6 +57,7 @@ flowchart TD
     MAP & SUM --> CAT["catalog.py<br/>Products + Products_Sources + Specs_Long + Compatibility<br/>derived: manufacturer, category, platform"]
     CAT --> QA["qa.py<br/>row counts, summary vs table, logic, data smells"]
     QA --> XL["writer.py -> output/jetson_catalog.xlsx (9 sheets)"]
+    QA --> CSV["writer.py -> output/agent_knowledge/*.csv<br/>(5 sheets + Column_Dictionary)"]
 ```
 
 ## Catalog format and why
@@ -81,6 +84,26 @@ Design rules:
 - **Super mode.** Super-mode figures go in `<col>_super` (and `power_super_min_w/max_w`). They never overwrite base figures.
 - **Numeric whitelist.** Numbers are only parsed for attributes typed numeric in [`src/schema.py`](src/schema.py). For example, `5 ~ 500 Hz` inside a vibration rating stays text.
 - **Summary facts.** Facts taken from the summary paragraph go only in `summary__*` columns, so they can't overwrite a table value. They are marked `summary_regex`.
+
+## Agent CSVs
+
+`output/agent_knowledge/` holds the agent-facing data as plain CSV, so it can be uploaded to a Claude Project or loaded by any tool without Excel:
+
+| File | Same as |
+|---|---|
+| `Products.csv` | Products sheet |
+| `Products_Sources.csv` | Products_Sources sheet (same rows and columns as Products.csv) |
+| `Specs_Long.csv` | Specs_Long sheet |
+| `Compatibility.csv` | Compatibility sheet |
+| `QA_Flags.csv` | QA_Flags sheet |
+| `Column_Dictionary.csv` | Column dictionary from the README sheet: column, unit, type, description, products_with_value |
+
+Format:
+- UTF-8 without a BOM, comma-separated, with a header row. Values with commas are quoted.
+- A blank cell means "not stated in the datasheet", as in the workbook.
+- Booleans are written as `TRUE` / `FALSE`.
+
+The CSVs come from the same in-memory data as the workbook in the same run. `tests/test_csv.py` checks that every cell matches the xlsx.
 
 ## Fallback strategy
 
@@ -172,11 +195,13 @@ src/
   catalog.py    raw rows -> Products / Products_Sources / Specs_Long / Compatibility
   summary.py    summary regex extractor + numbers for the cross-check
   qa.py         QA checks (never modify data)
-  writer.py     openpyxl workbook writer
+  writer.py     openpyxl workbook writer + agent CSV export
 tests/
   test_normalize.py  one test per edge case in the brief
   test_extract.py    A == B == C on all 20 files, split tables, zip input, bad file
   test_golden.py     hand-verified values + source pages, counts, invariants
+  test_csv.py        agent CSVs match the workbook cell for cell
 output/jetson_catalog.xlsx   the generated catalog (committed)
+output/agent_knowledge/      the same data as UTF-8 CSVs for the demo agent (committed)
 data/raw/                    datasheet PDFs (gitignored, not committed)
 ```

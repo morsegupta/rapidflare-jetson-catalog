@@ -39,6 +39,12 @@ def _sheet(wb, name):
 
 
 @pytest.fixture(scope="session")
+def csv_dir(catalog_path) -> Path:
+    """The agent CSVs written next to whichever catalog is under test."""
+    return catalog_path.parent / "agent_knowledge"
+
+
+@pytest.fixture(scope="session")
 def wb(catalog_path):
     w = openpyxl.load_workbook(catalog_path)
     return {name: _sheet(w, name) for name in w.sheetnames if name != "README"} | {"_names": w.sheetnames}

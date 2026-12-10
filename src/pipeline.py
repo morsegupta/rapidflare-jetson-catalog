@@ -18,7 +18,7 @@ from .catalog import build_catalog
 from .extract import FileExtraction, extract_file, file_prefix, product_id_from_filename
 from .qa import run_all
 from .schema import KNOWN_ROW_COUNTS
-from .writer import write_workbook
+from .writer import write_agent_csvs, write_workbook
 
 log = logging.getLogger("pipeline")
 
@@ -48,7 +48,12 @@ def collect_pdfs(input_path: Path, tmp: Path) -> list[Path]:
     return sorted(pdfs, key=lambda p: p.name)
 
 
-def run(input_path: Path, output: Path) -> tuple[list[FileExtraction], list[dict], object]:
+def default_csv_dir(output: Path) -> Path:
+    return output.parent / "agent_knowledge"
+
+
+def run(input_path: Path, output: Path, csv_dir: Path | None = None
+        ) -> tuple[list[FileExtraction], list[dict], object]:
     with tempfile.TemporaryDirectory() as td:
         pdfs = collect_pdfs(input_path, Path(td))
         log.info("Found %d PDF(s) in %s", len(pdfs), input_path)
@@ -82,6 +87,9 @@ def run(input_path: Path, output: Path) -> tuple[list[FileExtraction], list[dict
         })
     ts = _dt.datetime.now(_dt.timezone.utc).replace(microsecond=0).isoformat()
     write_workbook(output, cat, flags, run_log, ts)
+    csv_dir = csv_dir or default_csv_dir(output)
+    written = write_agent_csvs(csv_dir, cat, flags)
+    log.info("Wrote %d agent CSVs to %s", len(written), csv_dir)
     return extractions, flags, cat
 
 
@@ -89,7 +97,9 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="Datasheet PDFs -> Excel product catalog (deterministic, no LLM)")
     ap.add_argument("--input", required=True, type=Path, help="Folder of PDFs or a .zip")
     ap.add_argument("--output", required=True, type=Path, help="Output .xlsx path")
-    ap.add_argument("--strict", action="store_true", help="Exit 1 if any file FAILED or any error-severity flag")
+    ap.add_argument("--csv-dir", type=Path, default=None,
+                    help="Folder for the agent CSVs (default: <output folder>/agent_knowledge)")
+    ap.add_argument("--strict",action="store_true", help="Exit 1 if any file FAILED or any error-severity flag")
     ap.add_argument("--verbose", action="store_true", help="DEBUG logging")
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,
@@ -97,7 +107,8 @@ def main(argv=None) -> int:
     for noisy in ("pdfminer", "pypdf", "pdfplumber"):
         logging.getLogger(noisy).setLevel(logging.WARNING)
 
-    extractions, flags, cat = run(args.input, args.output)
+    csv_dir = args.csv_dir or default_csv_dir(args.output)
+    extractions, flags, cat = run(args.input, args.output, csv_dir)
 
     ok = sum(1 for f in extractions if f.status == "OK")
     failed = [f.file for f in extractions if f.status == "FAILED"]
@@ -108,6 +119,7 @@ def main(argv=None) -> int:
     print(f"Products: {len(cat.products)}  Table spec rows: {table_rows}  Specs_Long rows: {len(cat.specs_long)}")
     print(f"QA flags: error={sev.get('error', 0)} warn={sev.get('warn', 0)} info={sev.get('info', 0)}")
     print(f"Output: {args.output}")
+    print(f"Agent CSVs: {csv_dir}/")
     if failed:
         print("FAILED:", ", ".join(failed))
     if args.strict and (failed or sev.get("error", 0)):

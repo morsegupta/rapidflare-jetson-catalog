@@ -1,0 +1,487 @@
+product_id,product_name,spec_type,attribute_raw,attribute_base,mode,value_raw,value_num,value_min,value_max,unit,canonical_column,source_file,source_page,extraction_method,confidence
+ai-blox-blox-mx1010-1,Blox - MX1010-1,I/O,PoE,PoE,base,Yes,,,,,has_poe,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,I/O,HDMI,HDMI,base,Yes,,,,,has_hdmi,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,I/O,mPCIe,mPCIe,base,Yes,,,,,has_mpcie,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,I/O,CAN Bus,CAN Bus,base,Yes,,,,,has_can,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,I/O,M.2 Slot,M.2 Slot,base,Yes,,,,,has_m2,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,I/O,SIM Slot,SIM Slot,base,Yes,,,,,has_sim,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,I/O,USB Ports,USB Ports,base,1,1,,,,usb_ports,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,I/O,Digital IO,Digital IO,base,Yes,,,,,has_dio,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,I/O,SD/TF Card,SD/TF Card,base,Yes,,,,,has_sd_card,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,I/O,CAN Port Count,CAN Port Count,base,1,1,,,,can_ports,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,I/O,Ethernet Ports,Ethernet Ports,base,1,1,,,,ethernet_ports,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,I/O,Mini-PCIe Slot Count,Mini-PCIe Slot Count,base,1,1,,,,mini_pcie_slots,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,I/O,Digital I/O Channels (Total),Digital I/O Channels (Total),base,12,12,,,,dio_total,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,I/O,Max Ethernet Speed,Max Ethernet Speed,base,1GbE,1,,,Gbps,"max_ethernet_raw, max_ethernet_gbps",AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Power,Power Input,Power Input,base,12–24 V,,12,24,V,"power_input_min_v, power_input_max_v",AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Storage,Onboard Storage,Onboard Storage,base,16 GB,16,,,GB,onboard_storage_gb,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Thermal,Cooling,Cooling,base,Fanless,,,,,cooling,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Thermal,Max Operating Temp (device),Max Operating Temp (device),base,60 °C,60,,,°C,op_temp_max_c,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Thermal,Min Operating Temp (device),Min Operating Temp (device),base,-25 °C,-25,,,°C,op_temp_min_c,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Identity,Manufacturer,Manufacturer,base,AI Blox,,,,,manufacturer,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Identity,Product Line,Product Line,base,BLOX,,,,,product_line,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Ecosystem,Marketplace Listings,Marketplace Listings,base,NVIDIA Jetson Marketplace,,,,,marketplace_listings,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Ecosystem,Partner Programs,Partner Programs,base,NVIDIA Jetson Partner Network,,,,,partner_programs,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Compliance,Certifications,Certifications,base,CE,,,,,certifications,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Mechanical,Weight,Weight,base,700 g,700,,,g,weight_g,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Mechanical,IP Rating,IP Rating,base,IP67,,,,,ip_rating,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Mechanical,Shock Rating,Shock Rating,base,EN 60068-2-6/EN 60068-2-27,,,,,shock_rating,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Mechanical,Dimensions,Dimensions,base,115 × 41 × 227.2 mm,,,,mm,"dimensions_raw, dim_1_mm, dim_2_mm, dim_3_mm",AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Mechanical,Vibration Rating,Vibration Rating,base,EN 60068-2-6/EN 60068-2-27,,,,,vibration_rating,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Performance,Max FP32 TFLOPS,Max FP32 TFLOPS,base,0.236 TFLOPS,0.236,,,TFLOPS,fp32_tflops,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Connectivity,WiFi/Bluetooth,WiFi/Bluetooth,base,Yes,,,,,wifi_bt,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Connectivity,Cellular,Cellular,base,4G/LTE,,,,,cellular,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Compatibility,Compute Platforms,Compute Platforms,base,NVIDIA Jetson,,,,,compute_platforms,AI_Blox_Blox_MX1010_1_datasheet.pdf,1,table,high
+ai-blox-blox-mx1010-1,Blox - MX1010-1,Compatibility,Compute Module Families,Compute Module Families,base,Jetson Nano,,,,,compute_module_families,AI_Blox_Blox_MX1010_1_datasheet.pdf,2,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,I/O,PoE,PoE,base,Yes,,,,,has_poe,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,I/O,HDMI,HDMI,base,Yes,,,,,has_hdmi,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,I/O,CAN Bus,CAN Bus,base,Yes,,,,,has_can,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,I/O,M.2 Slot,M.2 Slot,base,Yes,,,,,has_m2,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,I/O,M.2 Slots (Key / Size),M.2 Slots (Key / Size),base,"B-key 3052, E-key 2230, M-key 2242",,,,,m2_slots_keys,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,I/O,SIM Slot,SIM Slot,base,Yes,,,,,has_sim,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,I/O,USB Ports,USB Ports,base,4,4,,,,usb_ports,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,I/O,Digital IO,Digital IO,base,Yes,,,,,has_dio,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,I/O,Serial COM,Serial COM,base,Yes,,,,,has_serial,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,I/O,MIPI Camera Inputs,MIPI Camera Inputs,base,2,2,,,,mipi_camera_inputs,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,I/O,M.2 Slot Count,M.2 Slot Count,base,3,3,,,,m2_slot_count,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,I/O,CAN Port Count,CAN Port Count,base,1,1,,,,can_ports,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,I/O,Ethernet Ports,Ethernet Ports,base,3,3,,,,ethernet_ports,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,I/O,PoE Port Count,PoE Port Count,base,2,2,,,,poe_ports,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,I/O,Digital I/O Channels (Total),Digital I/O Channels (Total),base,7,7,,,,dio_total,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,I/O,Serial Port Count,Serial Port Count,base,1,1,,,,serial_ports,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,I/O,Max Ethernet Speed,Max Ethernet Speed,base,1GbE,1,,,Gbps,"max_ethernet_raw, max_ethernet_gbps",Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Power,PoE Standard,PoE Standard,base,802.3af,,,,,poe_standard,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Power,Power Input,Power Input,base,12–24 V,,12,24,V,"power_input_min_v, power_input_max_v",Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Power,PoE Total Power Budget (W),PoE Total Power Budget (W),base,30 W,30,,,W,poe_budget_w,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Power,Max Power Consumption,Max Power Consumption,base,78 W,78,,,W,max_power_consumption_w,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Memory,Memory,Memory,base,8 GB,8,,,GB,memory_gb,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Storage,Onboard Storage,Onboard Storage,base,128 GB,128,,,GB,onboard_storage_gb,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Thermal,Max Operating Temp (device),Max Operating Temp (device),base,80 °C,80,,,°C,op_temp_max_c,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Thermal,Min Operating Temp (device),Min Operating Temp (device),base,-25 °C,-25,,,°C,op_temp_min_c,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Thermal,Operating Temp Condition,Operating Temp Condition,base,Depends on power mode,,,,,op_temp_condition,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Identity,Manufacturer,Manufacturer,base,Aetina,,,,,manufacturer,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Identity,Product Line,Product Line,base,Mini Series,,,,,product_line,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Identity,Lifecycle Status,Lifecycle Status,base,Active,,,,,lifecycle_status,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Software,SDK Support,SDK Support,base,JetPack 6.2,,,,,sdk_support,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Ecosystem,Partner Programs,Partner Programs,base,NVIDIA Jetson Partner Network,,,,,partner_programs,Aetina_AIB_MN33_S1_datasheet.pdf,1,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Compliance,Certifications,Certifications,base,"CE, FCC Class A, UKCA",,,,,certifications,Aetina_AIB_MN33_S1_datasheet.pdf,2,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Mechanical,Weight,Weight,base,164 g,164,,,g,weight_g,Aetina_AIB_MN33_S1_datasheet.pdf,2,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Mechanical,Shock Rating,Shock Rating,base,"10 G, IEC 60068-2-27, half sine, 11 ms duration",,,,,shock_rating,Aetina_AIB_MN33_S1_datasheet.pdf,2,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Mechanical,Dimensions,Dimensions,base,128 × 96.75 × 27.44 mm,,,,mm,"dimensions_raw, dim_1_mm, dim_2_mm, dim_3_mm",Aetina_AIB_MN33_S1_datasheet.pdf,2,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Mechanical,Vibration Rating,Vibration Rating,base,"1 Grms, IEC 60068-2-64, random, 5 ~ 500 Hz, 1 hr/axis",,,,,vibration_rating,Aetina_AIB_MN33_S1_datasheet.pdf,2,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Performance,Max AI Performance (TOPS),Max AI Performance (TOPS),base,70 TOPS,70,,,TOPS,ai_perf_tops,Aetina_AIB_MN33_S1_datasheet.pdf,2,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Performance,Max FP32 TFLOPS,Max FP32 TFLOPS,base,1.56 TFLOPS,1.56,,,TFLOPS,fp32_tflops,Aetina_AIB_MN33_S1_datasheet.pdf,2,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Performance,"Max AI Performance, Super mode (TOPS)",Max AI Performance (TOPS),super,117 TOPS,117,,,TOPS,ai_perf_tops_super,Aetina_AIB_MN33_S1_datasheet.pdf,2,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Performance,"Max FP32 TFLOPS, Super mode",Max FP32 TFLOPS,super,2.4 TFLOPS,2.4,,,TFLOPS,fp32_tflops_super,Aetina_AIB_MN33_S1_datasheet.pdf,2,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Connectivity,WiFi/Bluetooth,WiFi/Bluetooth,base,Yes,,,,,wifi_bt,Aetina_AIB_MN33_S1_datasheet.pdf,2,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Connectivity,Cellular,Cellular,base,5G,,,,,cellular,Aetina_AIB_MN33_S1_datasheet.pdf,2,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Compatibility,Compute Modules,Compute Modules,base,Jetson Orin NX 8GB,,,,,compute_modules,Aetina_AIB_MN33_S1_datasheet.pdf,2,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Compatibility,Compute Platforms,Compute Platforms,base,NVIDIA Jetson,,,,,compute_platforms,Aetina_AIB_MN33_S1_datasheet.pdf,2,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Compatibility,Compute Module Families,Compute Module Families,base,Jetson Orin NX,,,,,compute_module_families,Aetina_AIB_MN33_S1_datasheet.pdf,2,table,high
+aetina-aib-mn33-s1,AIB-MN33-S1,Environmental,Humidity Rating,Humidity Rating,base,95% @ 40°C (104°F) (non-condensing),,,,,humidity_rating,Aetina_AIB_MN33_S1_datasheet.pdf,2,table,high
+nvidia-igx-orin-700,IGX Orin 700,Memory,Memory,Memory,base,64 GB,64,,,GB,memory_gb,NVIDIA_IGX_Orin_700_datasheet.pdf,1,table,high
+nvidia-igx-orin-700,IGX Orin 700,Memory,Memory Type,Memory Type,base,LPDDR5,,,,,memory_type,NVIDIA_IGX_Orin_700_datasheet.pdf,1,table,high
+nvidia-igx-orin-700,IGX Orin 700,Compute,CPU Cores,CPU Cores,base,12,12,,,,cpu_cores,NVIDIA_IGX_Orin_700_datasheet.pdf,1,table,high
+nvidia-igx-orin-700,IGX Orin 700,Compute,Tensor Cores,Tensor Cores,base,64,64,,,,tensor_cores,NVIDIA_IGX_Orin_700_datasheet.pdf,1,table,high
+nvidia-igx-orin-700,IGX Orin 700,Compute,GPU CUDA Cores,GPU CUDA Cores,base,"2,048",2048,,,,gpu_cuda_cores,NVIDIA_IGX_Orin_700_datasheet.pdf,1,table,high
+nvidia-igx-orin-700,IGX Orin 700,Compute,GPU Architecture,GPU Architecture,base,Ampere,,,,,gpu_architecture,NVIDIA_IGX_Orin_700_datasheet.pdf,1,table,high
+nvidia-igx-orin-700,IGX Orin 700,Identity,Device Type,Device Type,base,Board Kit,,,,,device_type_raw,NVIDIA_IGX_Orin_700_datasheet.pdf,1,table,high
+nvidia-igx-orin-700,IGX Orin 700,Performance,Max AI Performance (TOPS),Max AI Performance (TOPS),base,"1,705 TOPS",1705,,,TOPS,ai_perf_tops,NVIDIA_IGX_Orin_700_datasheet.pdf,1,table,high
+nvidia-igx-orin-700,IGX Orin 700,Compatibility,Compute Platforms,Compute Platforms,base,NVIDIA IGX,,,,,compute_platforms,NVIDIA_IGX_Orin_700_datasheet.pdf,1,table,high
+nvidia-igx-orin-700,IGX Orin 700,Compatibility,Compute Module Families,Compute Module Families,base,IGX Orin,,,,,compute_module_families,NVIDIA_IGX_Orin_700_datasheet.pdf,1,table,high
+nvidia-igx-orin-700,IGX Orin 700,Summary,power_note,power_note,base,up to 125 W without dGPU,,,,,summary__power_note,NVIDIA_IGX_Orin_700_datasheet.pdf,1,summary_regex,medium
+nvidia-igx-orin-700,IGX Orin 700,Summary,lifecycle_until,lifecycle_until,base,2033,2033,,,,summary__lifecycle_until,NVIDIA_IGX_Orin_700_datasheet.pdf,1,summary_regex,medium
+nvidia-igx-orin-700,IGX Orin 700,Summary,notes_flags,notes_flags,base,with ECC; with dGPU support; without dGPU; functional safety; dual 100Gb/s ConnectX-7; 10-year lifecycle (until 2033),,,,,summary__notes_flags,NVIDIA_IGX_Orin_700_datasheet.pdf,1,summary_regex,medium
+nvidia-igx-t5000,IGX T5000,Power,Power Envelope,Power Envelope,base,40–130 W,,40,130,W,"power_min_w, power_max_w",NVIDIA_IGX_T5000_datasheet.pdf,1,table,high
+nvidia-igx-t5000,IGX T5000,Memory,Memory,Memory,base,128 GB,128,,,GB,memory_gb,NVIDIA_IGX_T5000_datasheet.pdf,1,table,high
+nvidia-igx-t5000,IGX T5000,Memory,Memory Type,Memory Type,base,LPDDR5X,,,,,memory_type,NVIDIA_IGX_T5000_datasheet.pdf,1,table,high
+nvidia-igx-t5000,IGX T5000,Memory,Memory Bandwidth (GB/s),Memory Bandwidth (GB/s),base,273,273,,,GB/s,memory_bw_gbps,NVIDIA_IGX_T5000_datasheet.pdf,1,table,high
+nvidia-igx-t5000,IGX T5000,Compute,CPU Cores,CPU Cores,base,14,14,,,,cpu_cores,NVIDIA_IGX_T5000_datasheet.pdf,1,table,high
+nvidia-igx-t5000,IGX T5000,Compute,GPU CUDA Cores,GPU CUDA Cores,base,"2,560",2560,,,,gpu_cuda_cores,NVIDIA_IGX_T5000_datasheet.pdf,1,table,high
+nvidia-igx-t5000,IGX T5000,Compute,GPU Architecture,GPU Architecture,base,Blackwell,,,,,gpu_architecture,NVIDIA_IGX_T5000_datasheet.pdf,1,table,high
+nvidia-igx-t5000,IGX T5000,Identity,Device Type,Device Type,base,System-on-Module,,,,,device_type_raw,NVIDIA_IGX_T5000_datasheet.pdf,1,table,high
+nvidia-igx-t5000,IGX T5000,Mechanical,Form Factor,Form Factor,base,699-pin B2B (100x87mm),,,,,form_factor,NVIDIA_IGX_T5000_datasheet.pdf,1,table,high
+nvidia-igx-t5000,IGX T5000,Performance,Max FP4 AI Performance (TFLOPS),Max FP4 AI Performance (TFLOPS),base,"2,070 TFLOPS",2070,,,TFLOPS,fp4_tflops,NVIDIA_IGX_T5000_datasheet.pdf,1,table,high
+nvidia-igx-t5000,IGX T5000,Compatibility,Compute Platforms,Compute Platforms,base,NVIDIA IGX,,,,,compute_platforms,NVIDIA_IGX_T5000_datasheet.pdf,1,table,high
+nvidia-igx-t5000,IGX T5000,Compatibility,Compute Module Families,Compute Module Families,base,IGX Thor,,,,,compute_module_families,NVIDIA_IGX_T5000_datasheet.pdf,1,table,high
+nvidia-igx-t5000,IGX T5000,Summary,part_numbers,part_numbers,base,900-23834-0080-000; 900-13834-0080-001,,,,,summary__part_numbers,NVIDIA_IGX_T5000_datasheet.pdf,1,summary_regex,medium
+nvidia-igx-t5000,IGX T5000,Summary,cpu_model,cpu_model,base,Neoverse-V3AE,,,,,summary__cpu_model,NVIDIA_IGX_T5000_datasheet.pdf,1,summary_regex,medium
+nvidia-igx-t5000,IGX T5000,Summary,notes_flags,notes_flags,base,no dGPU support; optional functional safety; pin-compatible,,,,,summary__notes_flags,NVIDIA_IGX_T5000_datasheet.pdf,1,summary_regex,medium
+nvidia-igx-thor-developer-kit-mini,IGX Thor Developer Kit Mini,I/O,SFP/QSFP Ports,SFP/QSFP Ports,base,1,1,,,,sfp_qsfp_ports,NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf,1,table,high
+nvidia-igx-thor-developer-kit-mini,IGX Thor Developer Kit Mini,I/O,Max Ethernet Speed,Max Ethernet Speed,base,25GbE,25,,,Gbps,"max_ethernet_raw, max_ethernet_gbps",NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf,1,table,high
+nvidia-igx-thor-developer-kit-mini,IGX Thor Developer Kit Mini,Power,Power Envelope,Power Envelope,base,40–130 W,,40,130,W,"power_min_w, power_max_w",NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf,1,table,high
+nvidia-igx-thor-developer-kit-mini,IGX Thor Developer Kit Mini,Memory,Memory,Memory,base,128 GB,128,,,GB,memory_gb,NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf,1,table,high
+nvidia-igx-thor-developer-kit-mini,IGX Thor Developer Kit Mini,Memory,Memory Type,Memory Type,base,LPDDR5X,,,,,memory_type,NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf,1,table,high
+nvidia-igx-thor-developer-kit-mini,IGX Thor Developer Kit Mini,Memory,Memory Bandwidth (GB/s),Memory Bandwidth (GB/s),base,273,273,,,GB/s,memory_bw_gbps,NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf,1,table,high
+nvidia-igx-thor-developer-kit-mini,IGX Thor Developer Kit Mini,Compute,CPU Cores,CPU Cores,base,14,14,,,,cpu_cores,NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf,1,table,high
+nvidia-igx-thor-developer-kit-mini,IGX Thor Developer Kit Mini,Compute,GPU CUDA Cores,GPU CUDA Cores,base,"2,560",2560,,,,gpu_cuda_cores,NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf,1,table,high
+nvidia-igx-thor-developer-kit-mini,IGX Thor Developer Kit Mini,Compute,GPU Architecture,GPU Architecture,base,Blackwell,,,,,gpu_architecture,NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf,1,table,high
+nvidia-igx-thor-developer-kit-mini,IGX Thor Developer Kit Mini,Identity,Device Type,Device Type,base,Developer Kit,,,,,device_type_raw,NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf,1,table,high
+nvidia-igx-thor-developer-kit-mini,IGX Thor Developer Kit Mini,Mechanical,Form Factor,Form Factor,base,699-pin B2B (100x87mm),,,,,form_factor,NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf,1,table,high
+nvidia-igx-thor-developer-kit-mini,IGX Thor Developer Kit Mini,Mechanical,Dimensions,Dimensions,base,243.19 × 112.4 × 56.88 mm,,,,mm,"dimensions_raw, dim_1_mm, dim_2_mm, dim_3_mm",NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf,1,table,high
+nvidia-igx-thor-developer-kit-mini,IGX Thor Developer Kit Mini,Performance,Max FP4 AI Performance (TFLOPS),Max FP4 AI Performance (TFLOPS),base,"2,070 TFLOPS",2070,,,TFLOPS,fp4_tflops,NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf,1,table,high
+nvidia-igx-thor-developer-kit-mini,IGX Thor Developer Kit Mini,Compatibility,Compute Platforms,Compute Platforms,base,NVIDIA IGX,,,,,compute_platforms,NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf,1,table,high
+nvidia-igx-thor-developer-kit-mini,IGX Thor Developer Kit Mini,Compatibility,Compute Module Families,Compute Module Families,base,IGX Thor,,,,,compute_module_families,NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf,1,table,high
+nvidia-igx-thor-developer-kit-mini,IGX Thor Developer Kit Mini,Summary,notes_flags,notes_flags,base,safety MCU; QSFP28 4x25GbE; Wi-Fi 6E,,,,,summary__notes_flags,NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf,1,summary_regex,medium
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,Power,Power Envelope,Power Envelope,base,15–40 W,,15,40,W,"power_min_w, power_max_w",NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,Power,"Power Envelope, Super mode",Power Envelope,super,15–60 W,,15,60,W,"power_super_min_w, power_super_max_w",NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,Memory,Memory,Memory,base,32 GB,32,,,GB,memory_gb,NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,Memory,Memory Type,Memory Type,base,LPDDR5,,,,,memory_type,NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,Memory,Memory Bandwidth (GB/s),Memory Bandwidth (GB/s),base,204.8,204.8,,,GB/s,memory_bw_gbps,NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,Compute,CPU Cores,CPU Cores,base,8,8,,,,cpu_cores,NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,Compute,Tensor Cores,Tensor Cores,base,56,56,,,,tensor_cores,NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,Compute,NVDLA Engines,NVDLA Engines,base,2,2,,,,nvdla_engines,NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,Compute,GPU CUDA Cores,GPU CUDA Cores,base,"1,792",1792,,,,gpu_cuda_cores,NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,Compute,GPU Architecture,GPU Architecture,base,Ampere,,,,,gpu_architecture,NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,Thermal,Module Max TTP Temperature,Module Max TTP Temperature,base,80 °C,80,,,°C,module_max_ttp_c,NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,Identity,Device Type,Device Type,base,System-on-Module,,,,,device_type_raw,NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,Mechanical,Form Factor,Form Factor,base,699-pin B2B (100x87mm),,,,,form_factor,NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,Performance,Max AI Performance (TOPS),Max AI Performance (TOPS),base,200 TOPS,200,,,TOPS,ai_perf_tops,NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,Performance,AI Performance Basis,AI Performance Basis,base,"INT8 TOPS (sparse, Base)",,,,,ai_perf_basis,NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,Performance,Max FP32 TFLOPS,Max FP32 TFLOPS,base,3.8 TFLOPS,3.8,,,TFLOPS,fp32_tflops,NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,Performance,"Max AI Performance, Super mode (TOPS)",Max AI Performance (TOPS),super,241 TOPS,241,,,TOPS,ai_perf_tops_super,NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,Compatibility,Compute Platforms,Compute Platforms,base,NVIDIA Jetson,,,,,compute_platforms,NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,Compatibility,Compute Module Families,Compute Module Families,base,Jetson AGX Orin,,,,,compute_module_families,NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-32gb,Jetson AGX Orin 32GB,Summary,cpu_model,cpu_model,base,Cortex-A78AE,,,,,summary__cpu_model,NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf,1,summary_regex,medium
+nvidia-jetson-agx-orin-64gb,Jetson AGX Orin 64GB,Power,Power Envelope,Power Envelope,base,15–60 W,,15,60,W,"power_min_w, power_max_w",NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-64gb,Jetson AGX Orin 64GB,Memory,Memory,Memory,base,64 GB,64,,,GB,memory_gb,NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-64gb,Jetson AGX Orin 64GB,Memory,Memory Type,Memory Type,base,LPDDR5,,,,,memory_type,NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-64gb,Jetson AGX Orin 64GB,Memory,Memory Bandwidth (GB/s),Memory Bandwidth (GB/s),base,204.8,204.8,,,GB/s,memory_bw_gbps,NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-64gb,Jetson AGX Orin 64GB,Compute,CPU Cores,CPU Cores,base,12,12,,,,cpu_cores,NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-64gb,Jetson AGX Orin 64GB,Compute,Tensor Cores,Tensor Cores,base,64,64,,,,tensor_cores,NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-64gb,Jetson AGX Orin 64GB,Compute,NVDLA Engines,NVDLA Engines,base,2,2,,,,nvdla_engines,NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-64gb,Jetson AGX Orin 64GB,Compute,GPU CUDA Cores,GPU CUDA Cores,base,"2,048",2048,,,,gpu_cuda_cores,NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-64gb,Jetson AGX Orin 64GB,Compute,GPU Architecture,GPU Architecture,base,Ampere,,,,,gpu_architecture,NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-64gb,Jetson AGX Orin 64GB,Thermal,Module Max TTP Temperature,Module Max TTP Temperature,base,80 °C,80,,,°C,module_max_ttp_c,NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-64gb,Jetson AGX Orin 64GB,Identity,Device Type,Device Type,base,System-on-Module,,,,,device_type_raw,NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-64gb,Jetson AGX Orin 64GB,Mechanical,Form Factor,Form Factor,base,699-pin B2B (100x87mm),,,,,form_factor,NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-64gb,Jetson AGX Orin 64GB,Performance,Max AI Performance (TOPS),Max AI Performance (TOPS),base,275 TOPS,275,,,TOPS,ai_perf_tops,NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-64gb,Jetson AGX Orin 64GB,Performance,Max FP32 TFLOPS,Max FP32 TFLOPS,base,5.3 TFLOPS,5.3,,,TFLOPS,fp32_tflops,NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-64gb,Jetson AGX Orin 64GB,Compatibility,Compute Platforms,Compute Platforms,base,NVIDIA Jetson,,,,,compute_platforms,NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-64gb,Jetson AGX Orin 64GB,Compatibility,Compute Module Families,Compute Module Families,base,Jetson AGX Orin,,,,,compute_module_families,NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-64gb,Jetson AGX Orin 64GB,Summary,cpu_model,cpu_model,base,Cortex-A78AE,,,,,summary__cpu_model,NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf,1,summary_regex,medium
+nvidia-jetson-agx-orin-industrial,Jetson AGX Orin Industrial,Power,Power Envelope,Power Envelope,base,15–75 W,,15,75,W,"power_min_w, power_max_w",NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-industrial,Jetson AGX Orin Industrial,Memory,Memory,Memory,base,64 GB,64,,,GB,memory_gb,NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-industrial,Jetson AGX Orin Industrial,Memory,Memory Type,Memory Type,base,LPDDR5,,,,,memory_type,NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-industrial,Jetson AGX Orin Industrial,Memory,Memory Bandwidth (GB/s),Memory Bandwidth (GB/s),base,204.8,204.8,,,GB/s,memory_bw_gbps,NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-industrial,Jetson AGX Orin Industrial,Compute,CPU Cores,CPU Cores,base,12,12,,,,cpu_cores,NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-industrial,Jetson AGX Orin Industrial,Compute,Tensor Cores,Tensor Cores,base,64,64,,,,tensor_cores,NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-industrial,Jetson AGX Orin Industrial,Compute,NVDLA Engines,NVDLA Engines,base,2,2,,,,nvdla_engines,NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-industrial,Jetson AGX Orin Industrial,Compute,GPU CUDA Cores,GPU CUDA Cores,base,"2,048",2048,,,,gpu_cuda_cores,NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-industrial,Jetson AGX Orin Industrial,Compute,GPU Architecture,GPU Architecture,base,Ampere,,,,,gpu_architecture,NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-industrial,Jetson AGX Orin Industrial,Thermal,Module Max TTP Temperature,Module Max TTP Temperature,base,85 °C,85,,,°C,module_max_ttp_c,NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-industrial,Jetson AGX Orin Industrial,Identity,Device Type,Device Type,base,System-on-Module,,,,,device_type_raw,NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-industrial,Jetson AGX Orin Industrial,Mechanical,Form Factor,Form Factor,base,699-pin B2B (100x87mm),,,,,form_factor,NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-industrial,Jetson AGX Orin Industrial,Performance,Max AI Performance (TOPS),Max AI Performance (TOPS),base,248 TOPS,248,,,TOPS,ai_perf_tops,NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-industrial,Jetson AGX Orin Industrial,Performance,Max FP32 TFLOPS,Max FP32 TFLOPS,base,4.8 TFLOPS,4.8,,,TFLOPS,fp32_tflops,NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-industrial,Jetson AGX Orin Industrial,Compatibility,Compute Platforms,Compute Platforms,base,NVIDIA Jetson,,,,,compute_platforms,NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-industrial,Jetson AGX Orin Industrial,Compatibility,Compute Module Families,Compute Module Families,base,Jetson AGX Orin,,,,,compute_module_families,NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf,1,table,high
+nvidia-jetson-agx-orin-industrial,Jetson AGX Orin Industrial,Summary,notes_flags,notes_flags,base,pin-compatible with AGX Orin,,,,,summary__notes_flags,NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf,1,summary_regex,medium
+nvidia-jetson-agx-thor-t5000,Jetson AGX Thor T5000,Power,Power Envelope,Power Envelope,base,40–130 W,,40,130,W,"power_min_w, power_max_w",NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf,1,table,high
+nvidia-jetson-agx-thor-t5000,Jetson AGX Thor T5000,Memory,Memory,Memory,base,128 GB,128,,,GB,memory_gb,NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf,1,table,high
+nvidia-jetson-agx-thor-t5000,Jetson AGX Thor T5000,Memory,Memory Type,Memory Type,base,LPDDR5X,,,,,memory_type,NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf,1,table,high
+nvidia-jetson-agx-thor-t5000,Jetson AGX Thor T5000,Memory,Memory Bandwidth (GB/s),Memory Bandwidth (GB/s),base,273,273,,,GB/s,memory_bw_gbps,NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf,1,table,high
+nvidia-jetson-agx-thor-t5000,Jetson AGX Thor T5000,Compute,CPU Cores,CPU Cores,base,14,14,,,,cpu_cores,NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf,1,table,high
+nvidia-jetson-agx-thor-t5000,Jetson AGX Thor T5000,Compute,GPU CUDA Cores,GPU CUDA Cores,base,"2,560",2560,,,,gpu_cuda_cores,NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf,1,table,high
+nvidia-jetson-agx-thor-t5000,Jetson AGX Thor T5000,Compute,GPU Architecture,GPU Architecture,base,Blackwell,,,,,gpu_architecture,NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf,1,table,high
+nvidia-jetson-agx-thor-t5000,Jetson AGX Thor T5000,Thermal,Module Max TTP Temperature,Module Max TTP Temperature,base,80 °C,80,,,°C,module_max_ttp_c,NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf,1,table,high
+nvidia-jetson-agx-thor-t5000,Jetson AGX Thor T5000,Thermal,Module Max Junction Temperature,Module Max Junction Temperature,base,115 °C,115,,,°C,module_max_junction_c,NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf,1,table,high
+nvidia-jetson-agx-thor-t5000,Jetson AGX Thor T5000,Identity,Device Type,Device Type,base,System-on-Module,,,,,device_type_raw,NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf,1,table,high
+nvidia-jetson-agx-thor-t5000,Jetson AGX Thor T5000,Performance,Max AI Performance (TOPS),Max AI Performance (TOPS),base,"1,035 TOPS",1035,,,TOPS,ai_perf_tops,NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf,1,table,high
+nvidia-jetson-agx-thor-t5000,Jetson AGX Thor T5000,Performance,Max FP4 AI Performance (TFLOPS),Max FP4 AI Performance (TFLOPS),base,"2,070 TFLOPS",2070,,,TFLOPS,fp4_tflops,NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf,1,table,high
+nvidia-jetson-agx-thor-t5000,Jetson AGX Thor T5000,Performance,Max FP32 TFLOPS,Max FP32 TFLOPS,base,8.064 TFLOPS,8.064,,,TFLOPS,fp32_tflops,NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf,1,table,high
+nvidia-jetson-agx-thor-t5000,Jetson AGX Thor T5000,Compatibility,Compute Platforms,Compute Platforms,base,NVIDIA Jetson,,,,,compute_platforms,NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf,1,table,high
+nvidia-jetson-agx-thor-t5000,Jetson AGX Thor T5000,Compatibility,Compute Module Families,Compute Module Families,base,Jetson Thor,,,,,compute_module_families,NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf,1,table,high
+nvidia-jetson-agx-thor-t5000,Jetson AGX Thor T5000,Summary,notes_flags,notes_flags,base,MIG-capable; PCIe Gen5,,,,,summary__notes_flags,NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf,1,summary_regex,medium
+nvidia-jetson-agx-xavier-32gb,Jetson AGX Xavier 32GB,Power,Power Envelope,Power Envelope,base,10–30 W,,10,30,W,"power_min_w, power_max_w",NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-xavier-32gb,Jetson AGX Xavier 32GB,Memory,Memory,Memory,base,32 GB,32,,,GB,memory_gb,NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-xavier-32gb,Jetson AGX Xavier 32GB,Memory,Memory Type,Memory Type,base,LPDDR4x,,,,,memory_type,NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-xavier-32gb,Jetson AGX Xavier 32GB,Memory,Memory Bandwidth (GB/s),Memory Bandwidth (GB/s),base,136.5,136.5,,,GB/s,memory_bw_gbps,NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-xavier-32gb,Jetson AGX Xavier 32GB,Compute,CPU Cores,CPU Cores,base,8,8,,,,cpu_cores,NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-xavier-32gb,Jetson AGX Xavier 32GB,Compute,Tensor Cores,Tensor Cores,base,64,64,,,,tensor_cores,NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-xavier-32gb,Jetson AGX Xavier 32GB,Compute,NVDLA Engines,NVDLA Engines,base,2,2,,,,nvdla_engines,NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-xavier-32gb,Jetson AGX Xavier 32GB,Compute,GPU CUDA Cores,GPU CUDA Cores,base,512,512,,,,gpu_cuda_cores,NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-xavier-32gb,Jetson AGX Xavier 32GB,Compute,GPU Architecture,GPU Architecture,base,Volta,,,,,gpu_architecture,NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-xavier-32gb,Jetson AGX Xavier 32GB,Thermal,Module Max TTP Temperature,Module Max TTP Temperature,base,80 °C,80,,,°C,module_max_ttp_c,NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-xavier-32gb,Jetson AGX Xavier 32GB,Identity,Device Type,Device Type,base,System-on-Module,,,,,device_type_raw,NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-xavier-32gb,Jetson AGX Xavier 32GB,Mechanical,Form Factor,Form Factor,base,699-pin B2B (100x87mm),,,,,form_factor,NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-xavier-32gb,Jetson AGX Xavier 32GB,Performance,Max AI Performance (TOPS),Max AI Performance (TOPS),base,32 TOPS,32,,,TOPS,ai_perf_tops,NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-xavier-32gb,Jetson AGX Xavier 32GB,Performance,Max FP32 TFLOPS,Max FP32 TFLOPS,base,1.41 TFLOPS,1.41,,,TFLOPS,fp32_tflops,NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-xavier-32gb,Jetson AGX Xavier 32GB,Compatibility,Compute Platforms,Compute Platforms,base,NVIDIA Jetson,,,,,compute_platforms,NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-xavier-32gb,Jetson AGX Xavier 32GB,Compatibility,Compute Module Families,Compute Module Families,base,Jetson AGX Xavier,,,,,compute_module_families,NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf,1,table,high
+nvidia-jetson-agx-xavier-32gb,Jetson AGX Xavier 32GB,Summary,cpu_model,cpu_model,base,Carmel,,,,,summary__cpu_model,NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf,1,summary_regex,medium
+nvidia-jetson-nano,Jetson Nano,Power,Power Envelope,Power Envelope,base,5–10 W,,5,10,W,"power_min_w, power_max_w",NVIDIA_Jetson_Nano_datasheet.pdf,1,table,high
+nvidia-jetson-nano,Jetson Nano,Memory,Memory,Memory,base,4 GB,4,,,GB,memory_gb,NVIDIA_Jetson_Nano_datasheet.pdf,1,table,high
+nvidia-jetson-nano,Jetson Nano,Memory,Memory Type,Memory Type,base,LPDDR4,,,,,memory_type,NVIDIA_Jetson_Nano_datasheet.pdf,1,table,high
+nvidia-jetson-nano,Jetson Nano,Memory,Memory Bandwidth (GB/s),Memory Bandwidth (GB/s),base,25.6,25.6,,,GB/s,memory_bw_gbps,NVIDIA_Jetson_Nano_datasheet.pdf,1,table,high
+nvidia-jetson-nano,Jetson Nano,Compute,CPU Cores,CPU Cores,base,4,4,,,,cpu_cores,NVIDIA_Jetson_Nano_datasheet.pdf,1,table,high
+nvidia-jetson-nano,Jetson Nano,Compute,Tensor Cores,Tensor Cores,base,0,0,,,,tensor_cores,NVIDIA_Jetson_Nano_datasheet.pdf,1,table,high
+nvidia-jetson-nano,Jetson Nano,Compute,NVDLA Engines,NVDLA Engines,base,0,0,,,,nvdla_engines,NVIDIA_Jetson_Nano_datasheet.pdf,1,table,high
+nvidia-jetson-nano,Jetson Nano,Compute,GPU CUDA Cores,GPU CUDA Cores,base,128,128,,,,gpu_cuda_cores,NVIDIA_Jetson_Nano_datasheet.pdf,1,table,high
+nvidia-jetson-nano,Jetson Nano,Compute,GPU Architecture,GPU Architecture,base,Maxwell,,,,,gpu_architecture,NVIDIA_Jetson_Nano_datasheet.pdf,1,table,high
+nvidia-jetson-nano,Jetson Nano,Identity,Device Type,Device Type,base,System-on-Module,,,,,device_type_raw,NVIDIA_Jetson_Nano_datasheet.pdf,1,table,high
+nvidia-jetson-nano,Jetson Nano,Mechanical,Form Factor,Form Factor,base,260-pin SO-DIMM (69.6x45mm),,,,,form_factor,NVIDIA_Jetson_Nano_datasheet.pdf,1,table,high
+nvidia-jetson-nano,Jetson Nano,Performance,Max FP32 TFLOPS,Max FP32 TFLOPS,base,0.236 TFLOPS,0.236,,,TFLOPS,fp32_tflops,NVIDIA_Jetson_Nano_datasheet.pdf,1,table,high
+nvidia-jetson-nano,Jetson Nano,Compatibility,Compute Platforms,Compute Platforms,base,NVIDIA Jetson,,,,,compute_platforms,NVIDIA_Jetson_Nano_datasheet.pdf,1,table,high
+nvidia-jetson-nano,Jetson Nano,Compatibility,Compute Module Families,Compute Module Families,base,Jetson Nano,,,,,compute_module_families,NVIDIA_Jetson_Nano_datasheet.pdf,1,table,high
+nvidia-jetson-nano,Jetson Nano,Summary,cpu_model,cpu_model,base,Cortex-A57,,,,,summary__cpu_model,NVIDIA_Jetson_Nano_datasheet.pdf,1,summary_regex,medium
+nvidia-jetson-nano,Jetson Nano,Summary,fp16_perf,fp16_perf,base,472 GFLOPS FP16,,,,,summary__fp16_perf,NVIDIA_Jetson_Nano_datasheet.pdf,1,summary_regex,medium
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Power,Power Envelope,Power Envelope,base,10–25 W,,10,25,W,"power_min_w, power_max_w",NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Power,"Power Envelope, Super mode",Power Envelope,super,10–40 W,,10,40,W,"power_super_min_w, power_super_max_w",NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Memory,Memory,Memory,base,16 GB,16,,,GB,memory_gb,NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Memory,Memory Type,Memory Type,base,LPDDR5,,,,,memory_type,NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Memory,Memory Bandwidth (GB/s),Memory Bandwidth (GB/s),base,102,102,,,GB/s,memory_bw_gbps,NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Memory,"Memory Bandwidth, Super mode (GB/s)",Memory Bandwidth (GB/s),super,102,102,,,GB/s,memory_bw_gbps_super,NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Compute,CPU Cores,CPU Cores,base,8,8,,,,cpu_cores,NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Compute,Tensor Cores,Tensor Cores,base,32,32,,,,tensor_cores,NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Compute,NVDLA Engines,NVDLA Engines,base,2,2,,,,nvdla_engines,NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Compute,GPU CUDA Cores,GPU CUDA Cores,base,"1,024",1024,,,,gpu_cuda_cores,NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Compute,GPU Architecture,GPU Architecture,base,Ampere,,,,,gpu_architecture,NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Thermal,Module Max Junction Temperature,Module Max Junction Temperature,base,105 °C,105,,,°C,module_max_junction_c,NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Identity,Device Type,Device Type,base,System-on-Module,,,,,device_type_raw,NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Mechanical,Form Factor,Form Factor,base,260-pin SO-DIMM (69.6x45mm),,,,,form_factor,NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Performance,Max AI Performance (TOPS),Max AI Performance (TOPS),base,100 TOPS,100,,,TOPS,ai_perf_tops,NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Performance,Max FP32 TFLOPS,Max FP32 TFLOPS,base,1.88 TFLOPS,1.88,,,TFLOPS,fp32_tflops,NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Performance,"Max AI Performance, Super mode (TOPS)",Max AI Performance (TOPS),super,157 TOPS,157,,,TOPS,ai_perf_tops_super,NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Performance,"Max FP32 TFLOPS, Super mode",Max FP32 TFLOPS,super,2.4 TFLOPS,2.4,,,TFLOPS,fp32_tflops_super,NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Compatibility,Compute Platforms,Compute Platforms,base,NVIDIA Jetson,,,,,compute_platforms,NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Compatibility,Compute Module Families,Compute Module Families,base,Jetson Orin NX,,,,,compute_module_families,NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nx-16gb,Jetson Orin NX 16GB,Summary,cpu_model,cpu_model,base,Cortex-A78AE,,,,,summary__cpu_model,NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf,1,summary_regex,medium
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,Power,Power Envelope,Power Envelope,base,7–15 W,,7,15,W,"power_min_w, power_max_w",NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,Power,"Power Envelope, Super mode",Power Envelope,super,7–25 W,,7,25,W,"power_super_min_w, power_super_max_w",NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,Memory,Memory,Memory,base,8 GB,8,,,GB,memory_gb,NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,Memory,Memory Type,Memory Type,base,LPDDR5,,,,,memory_type,NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,Memory,Memory Bandwidth (GB/s),Memory Bandwidth (GB/s),base,68,68,,,GB/s,memory_bw_gbps,NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,Memory,"Memory Bandwidth, Super mode (GB/s)",Memory Bandwidth (GB/s),super,102,102,,,GB/s,memory_bw_gbps_super,NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,Compute,CPU Cores,CPU Cores,base,6,6,,,,cpu_cores,NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,Compute,Tensor Cores,Tensor Cores,base,32,32,,,,tensor_cores,NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,Compute,NVDLA Engines,NVDLA Engines,base,0,0,,,,nvdla_engines,NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,Compute,GPU CUDA Cores,GPU CUDA Cores,base,"1,024",1024,,,,gpu_cuda_cores,NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,Compute,GPU Architecture,GPU Architecture,base,Ampere,,,,,gpu_architecture,NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,Thermal,Module Max Junction Temperature,Module Max Junction Temperature,base,105 °C,105,,,°C,module_max_junction_c,NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,Identity,Device Type,Device Type,base,System-on-Module,,,,,device_type_raw,NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,Mechanical,Form Factor,Form Factor,base,260-pin SO-DIMM (69.6x45mm),,,,,form_factor,NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,Performance,Max AI Performance (TOPS),Max AI Performance (TOPS),base,40 TOPS,40,,,TOPS,ai_perf_tops,NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,Performance,"Max AI Performance, Super mode (TOPS)",Max AI Performance (TOPS),super,67 TOPS,67,,,TOPS,ai_perf_tops_super,NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,Performance,"Max FP32 TFLOPS, Super mode",Max FP32 TFLOPS,super,2.1 TFLOPS,2.1,,,TFLOPS,fp32_tflops_super,NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,Compatibility,Compute Platforms,Compute Platforms,base,NVIDIA Jetson,,,,,compute_platforms,NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,Compatibility,Compute Module Families,Compute Module Families,base,Jetson Orin Nano,,,,,compute_module_families,NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-8gb,Jetson Orin Nano 8GB,Summary,cpu_model,cpu_model,base,Cortex-A78AE,,,,,summary__cpu_model,NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf,1,summary_regex,medium
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,I/O,Max Ethernet Speed,Max Ethernet Speed,base,1GbE,1,,,Gbps,"max_ethernet_raw, max_ethernet_gbps",NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Power,Power Envelope,Power Envelope,base,7–15 W,,7,15,W,"power_min_w, power_max_w",NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Power,"Power Envelope, Super mode",Power Envelope,super,7–25 W,,7,25,W,"power_super_min_w, power_super_max_w",NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Memory,Memory,Memory,base,8 GB,8,,,GB,memory_gb,NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Memory,Memory Type,Memory Type,base,LPDDR5,,,,,memory_type,NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Memory,Memory Bandwidth (GB/s),Memory Bandwidth (GB/s),base,68,68,,,GB/s,memory_bw_gbps,NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Memory,"Memory Bandwidth, Super mode (GB/s)",Memory Bandwidth (GB/s),super,102,102,,,GB/s,memory_bw_gbps_super,NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Compute,CPU Cores,CPU Cores,base,6,6,,,,cpu_cores,NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Compute,Tensor Cores,Tensor Cores,base,32,32,,,,tensor_cores,NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Compute,NVDLA Engines,NVDLA Engines,base,0,0,,,,nvdla_engines,NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Compute,GPU CUDA Cores,GPU CUDA Cores,base,"1,024",1024,,,,gpu_cuda_cores,NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Compute,GPU Architecture,GPU Architecture,base,Ampere,,,,,gpu_architecture,NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Thermal,Max Operating Temp (device),Max Operating Temp (device),base,35 °C,35,,,°C,op_temp_max_c,NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Thermal,Min Operating Temp (device),Min Operating Temp (device),base,0 °C,0,,,°C,op_temp_min_c,NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Identity,Device Type,Device Type,base,Developer Kit,,,,,device_type_raw,NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Mechanical,Form Factor,Form Factor,base,260-pin SO-DIMM (69.6x45mm),,,,,form_factor,NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Performance,Max AI Performance (TOPS),Max AI Performance (TOPS),base,40 TOPS,40,,,TOPS,ai_perf_tops,NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Performance,"Max AI Performance, Super mode (TOPS)",Max AI Performance (TOPS),super,67 TOPS,67,,,TOPS,ai_perf_tops_super,NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Performance,"Max FP32 TFLOPS, Super mode",Max FP32 TFLOPS,super,2.1 TFLOPS,2.1,,,TFLOPS,fp32_tflops_super,NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Compatibility,Compute Platforms,Compute Platforms,base,NVIDIA Jetson,,,,,compute_platforms,NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Compatibility,Compute Module Families,Compute Module Families,base,Jetson Orin Nano,,,,,compute_module_families,NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,table,high
+nvidia-jetson-orin-nano-super-developer-kit,Jetson Orin Nano Super Developer Kit,Summary,price_usd,price_usd,base,249,249,,,USD,summary__price_usd,NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf,1,summary_regex,medium
+nvidia-jetson-t4000,Jetson T4000,Power,Power Envelope,Power Envelope,base,40–70 W,,40,70,W,"power_min_w, power_max_w",NVIDIA_Jetson_T4000_datasheet.pdf,1,table,high
+nvidia-jetson-t4000,Jetson T4000,Memory,Memory,Memory,base,64 GB,64,,,GB,memory_gb,NVIDIA_Jetson_T4000_datasheet.pdf,1,table,high
+nvidia-jetson-t4000,Jetson T4000,Memory,Memory Type,Memory Type,base,LPDDR5X,,,,,memory_type,NVIDIA_Jetson_T4000_datasheet.pdf,1,table,high
+nvidia-jetson-t4000,Jetson T4000,Memory,Memory Bandwidth (GB/s),Memory Bandwidth (GB/s),base,273,273,,,GB/s,memory_bw_gbps,NVIDIA_Jetson_T4000_datasheet.pdf,1,table,high
+nvidia-jetson-t4000,Jetson T4000,Compute,CPU Cores,CPU Cores,base,12,12,,,,cpu_cores,NVIDIA_Jetson_T4000_datasheet.pdf,1,table,high
+nvidia-jetson-t4000,Jetson T4000,Compute,GPU CUDA Cores,GPU CUDA Cores,base,"1,536",1536,,,,gpu_cuda_cores,NVIDIA_Jetson_T4000_datasheet.pdf,1,table,high
+nvidia-jetson-t4000,Jetson T4000,Compute,GPU Architecture,GPU Architecture,base,Blackwell,,,,,gpu_architecture,NVIDIA_Jetson_T4000_datasheet.pdf,1,table,high
+nvidia-jetson-t4000,Jetson T4000,Thermal,Module Max TTP Temperature,Module Max TTP Temperature,base,75 °C,75,,,°C,module_max_ttp_c,NVIDIA_Jetson_T4000_datasheet.pdf,1,table,high
+nvidia-jetson-t4000,Jetson T4000,Thermal,Module Max Junction Temperature,Module Max Junction Temperature,base,115 °C,115,,,°C,module_max_junction_c,NVIDIA_Jetson_T4000_datasheet.pdf,1,table,high
+nvidia-jetson-t4000,Jetson T4000,Identity,Device Type,Device Type,base,System-on-Module,,,,,device_type_raw,NVIDIA_Jetson_T4000_datasheet.pdf,1,table,high
+nvidia-jetson-t4000,Jetson T4000,Performance,Max AI Performance (TOPS),Max AI Performance (TOPS),base,600 TOPS,600,,,TOPS,ai_perf_tops,NVIDIA_Jetson_T4000_datasheet.pdf,1,table,high
+nvidia-jetson-t4000,Jetson T4000,Performance,Max FP4 AI Performance (TFLOPS),Max FP4 AI Performance (TFLOPS),base,"1,200 TFLOPS",1200,,,TFLOPS,fp4_tflops,NVIDIA_Jetson_T4000_datasheet.pdf,1,table,high
+nvidia-jetson-t4000,Jetson T4000,Performance,Max FP32 TFLOPS,Max FP32 TFLOPS,base,4.7 TFLOPS,4.7,,,TFLOPS,fp32_tflops,NVIDIA_Jetson_T4000_datasheet.pdf,1,table,high
+nvidia-jetson-t4000,Jetson T4000,Compatibility,Compute Platforms,Compute Platforms,base,NVIDIA Jetson,,,,,compute_platforms,NVIDIA_Jetson_T4000_datasheet.pdf,1,table,high
+nvidia-jetson-t4000,Jetson T4000,Compatibility,Compute Module Families,Compute Module Families,base,Jetson Thor,,,,,compute_module_families,NVIDIA_Jetson_T4000_datasheet.pdf,1,table,high
+nvidia-jetson-tx2,Jetson TX2,Power,Power Envelope,Power Envelope,base,7.5–15 W,,7.5,15,W,"power_min_w, power_max_w",NVIDIA_Jetson_TX2_datasheet.pdf,1,table,high
+nvidia-jetson-tx2,Jetson TX2,Memory,Memory,Memory,base,8 GB,8,,,GB,memory_gb,NVIDIA_Jetson_TX2_datasheet.pdf,1,table,high
+nvidia-jetson-tx2,Jetson TX2,Memory,Memory Type,Memory Type,base,LPDDR4,,,,,memory_type,NVIDIA_Jetson_TX2_datasheet.pdf,1,table,high
+nvidia-jetson-tx2,Jetson TX2,Memory,Memory Bandwidth (GB/s),Memory Bandwidth (GB/s),base,59.7,59.7,,,GB/s,memory_bw_gbps,NVIDIA_Jetson_TX2_datasheet.pdf,1,table,high
+nvidia-jetson-tx2,Jetson TX2,Compute,CPU Cores,CPU Cores,base,6,6,,,,cpu_cores,NVIDIA_Jetson_TX2_datasheet.pdf,1,table,high
+nvidia-jetson-tx2,Jetson TX2,Compute,Tensor Cores,Tensor Cores,base,0,0,,,,tensor_cores,NVIDIA_Jetson_TX2_datasheet.pdf,1,table,high
+nvidia-jetson-tx2,Jetson TX2,Compute,NVDLA Engines,NVDLA Engines,base,0,0,,,,nvdla_engines,NVIDIA_Jetson_TX2_datasheet.pdf,1,table,high
+nvidia-jetson-tx2,Jetson TX2,Compute,GPU CUDA Cores,GPU CUDA Cores,base,256,256,,,,gpu_cuda_cores,NVIDIA_Jetson_TX2_datasheet.pdf,1,table,high
+nvidia-jetson-tx2,Jetson TX2,Compute,GPU Architecture,GPU Architecture,base,Pascal,,,,,gpu_architecture,NVIDIA_Jetson_TX2_datasheet.pdf,1,table,high
+nvidia-jetson-tx2,Jetson TX2,Thermal,Module Max TTP Temperature,Module Max TTP Temperature,base,80 °C,80,,,°C,module_max_ttp_c,NVIDIA_Jetson_TX2_datasheet.pdf,1,table,high
+nvidia-jetson-tx2,Jetson TX2,Identity,Device Type,Device Type,base,System-on-Module,,,,,device_type_raw,NVIDIA_Jetson_TX2_datasheet.pdf,1,table,high
+nvidia-jetson-tx2,Jetson TX2,Identity,Lifecycle Status,Lifecycle Status,base,EOL,,,,,lifecycle_status,NVIDIA_Jetson_TX2_datasheet.pdf,1,table,high
+nvidia-jetson-tx2,Jetson TX2,Mechanical,Form Factor,Form Factor,base,400-pin B2B (50x87mm),,,,,form_factor,NVIDIA_Jetson_TX2_datasheet.pdf,1,table,high
+nvidia-jetson-tx2,Jetson TX2,Performance,Max FP32 TFLOPS,Max FP32 TFLOPS,base,0.666 TFLOPS,0.666,,,TFLOPS,fp32_tflops,NVIDIA_Jetson_TX2_datasheet.pdf,1,table,high
+nvidia-jetson-tx2,Jetson TX2,Compatibility,Compute Platforms,Compute Platforms,base,NVIDIA Jetson,,,,,compute_platforms,NVIDIA_Jetson_TX2_datasheet.pdf,1,table,high
+nvidia-jetson-tx2,Jetson TX2,Compatibility,Compute Module Families,Compute Module Families,base,Jetson TX2,,,,,compute_module_families,NVIDIA_Jetson_TX2_datasheet.pdf,1,table,high
+nvidia-jetson-tx2,Jetson TX2,Summary,cpu_model,cpu_model,base,Denver; Cortex-A57,,,,,summary__cpu_model,NVIDIA_Jetson_TX2_datasheet.pdf,1,summary_regex,medium
+nvidia-jetson-tx2,Jetson TX2,Summary,fp16_perf,fp16_perf,base,1.33 TFLOPS FP16,,,,,summary__fp16_perf,NVIDIA_Jetson_TX2_datasheet.pdf,1,summary_regex,medium
+nvidia-jetson-xavier-nx-16gb,Jetson Xavier NX 16GB,Power,Power Envelope,Power Envelope,base,10–20 W,,10,20,W,"power_min_w, power_max_w",NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-xavier-nx-16gb,Jetson Xavier NX 16GB,Memory,Memory,Memory,base,16 GB,16,,,GB,memory_gb,NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-xavier-nx-16gb,Jetson Xavier NX 16GB,Memory,Memory Type,Memory Type,base,LPDDR4x,,,,,memory_type,NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-xavier-nx-16gb,Jetson Xavier NX 16GB,Memory,Memory Bandwidth (GB/s),Memory Bandwidth (GB/s),base,59.7,59.7,,,GB/s,memory_bw_gbps,NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-xavier-nx-16gb,Jetson Xavier NX 16GB,Compute,CPU Cores,CPU Cores,base,6,6,,,,cpu_cores,NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-xavier-nx-16gb,Jetson Xavier NX 16GB,Compute,Tensor Cores,Tensor Cores,base,48,48,,,,tensor_cores,NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-xavier-nx-16gb,Jetson Xavier NX 16GB,Compute,NVDLA Engines,NVDLA Engines,base,2,2,,,,nvdla_engines,NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-xavier-nx-16gb,Jetson Xavier NX 16GB,Compute,GPU CUDA Cores,GPU CUDA Cores,base,384,384,,,,gpu_cuda_cores,NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-xavier-nx-16gb,Jetson Xavier NX 16GB,Compute,GPU Architecture,GPU Architecture,base,Volta,,,,,gpu_architecture,NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-xavier-nx-16gb,Jetson Xavier NX 16GB,Thermal,Module Max Junction Temperature,Module Max Junction Temperature,base,90 °C,90,,,°C,module_max_junction_c,NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-xavier-nx-16gb,Jetson Xavier NX 16GB,Identity,Device Type,Device Type,base,System-on-Module,,,,,device_type_raw,NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-xavier-nx-16gb,Jetson Xavier NX 16GB,Mechanical,Form Factor,Form Factor,base,260-pin SO-DIMM (69.6x45mm),,,,,form_factor,NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-xavier-nx-16gb,Jetson Xavier NX 16GB,Performance,Max AI Performance (TOPS),Max AI Performance (TOPS),base,21 TOPS,21,,,TOPS,ai_perf_tops,NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-xavier-nx-16gb,Jetson Xavier NX 16GB,Performance,Max FP32 TFLOPS,Max FP32 TFLOPS,base,0.845 TFLOPS,0.845,,,TFLOPS,fp32_tflops,NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-xavier-nx-16gb,Jetson Xavier NX 16GB,Compatibility,Compute Platforms,Compute Platforms,base,NVIDIA Jetson,,,,,compute_platforms,NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-xavier-nx-16gb,Jetson Xavier NX 16GB,Compatibility,Compute Module Families,Compute Module Families,base,Jetson Xavier NX,,,,,compute_module_families,NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf,1,table,high
+nvidia-jetson-xavier-nx-16gb,Jetson Xavier NX 16GB,Summary,cpu_model,cpu_model,base,Carmel,,,,,summary__cpu_model,NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf,1,summary_regex,medium
+neousys-nru-120s,NRU-120S,I/O,PoE,PoE,base,Yes,,,,,has_poe,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,I/O,mPCIe,mPCIe,base,Yes,,,,,has_mpcie,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,I/O,CAN Bus,CAN Bus,base,Yes,,,,,has_can,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,I/O,M.2 Slot,M.2 Slot,base,Yes,,,,,has_m2,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,I/O,M.2 Slots (Key / Size),M.2 Slots (Key / Size),base,M-key 2280,,,,,m2_slots_keys,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,I/O,SIM Slot,SIM Slot,base,Yes,,,,,has_sim,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,I/O,USB Ports,USB Ports,base,4,4,,,,usb_ports,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,I/O,Digital IO,Digital IO,base,Yes,,,,,has_dio,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,I/O,Serial COM,Serial COM,base,Yes,,,,,has_serial,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,I/O,DisplayPort,DisplayPort,base,Yes,,,,,has_displayport,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,I/O,PCIe Max Generation,PCIe Max Generation,base,3,3,,,,pcie_max_gen,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,I/O,M.2 Slot Count,M.2 Slot Count,base,1,1,,,,m2_slot_count,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,I/O,CAN Port Count,CAN Port Count,base,1,1,,,,can_ports,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,I/O,Ethernet Ports,Ethernet Ports,base,4,4,,,,ethernet_ports,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,I/O,PoE Port Count,PoE Port Count,base,4,4,,,,poe_ports,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,I/O,Mini-PCIe Slot Count,Mini-PCIe Slot Count,base,1,1,,,,mini_pcie_slots,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,I/O,Digital I/O Channels (Total),Digital I/O Channels (Total),base,7,7,,,,dio_total,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,I/O,Serial Port Count,Serial Port Count,base,1,1,,,,serial_ports,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,I/O,Max Ethernet Speed,Max Ethernet Speed,base,1GbE,1,,,Gbps,"max_ethernet_raw, max_ethernet_gbps",Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,I/O,Digital Input Channels,Digital Input Channels,base,3,3,,,,di_channels,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,I/O,Digital Output Channels,Digital Output Channels,base,4,4,,,,do_channels,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,Power,PoE Standard,PoE Standard,base,802.3at,,,,,poe_standard,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,Power,Power Input,Power Input,base,8–35 V,,8,35,V,"power_input_min_v, power_input_max_v",Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,Power,Max Power Consumption,Max Power Consumption,base,30 W,30,,,W,max_power_consumption_w,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,Memory,Memory,Memory,base,32 GB,32,,,GB,memory_gb,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,Storage,Onboard Storage,Onboard Storage,base,32 GB,32,,,GB,onboard_storage_gb,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,Storage,"2.5"" Drive Bays","2.5"" Drive Bays",base,2,2,,,,drive_bays_2_5in,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,Thermal,Cooling,Cooling,base,Fan/Fanless,,,,,cooling,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,Thermal,Max Operating Temp (device),Max Operating Temp (device),base,70 °C,70,,,°C,op_temp_max_c,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,Thermal,Min Operating Temp (device),Min Operating Temp (device),base,-25 °C,-25,,,°C,op_temp_min_c,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,Thermal,Operating Temp Condition,Operating Temp Condition,base,"Depends on power mode, Depends on installed peripherals",,,,,op_temp_condition,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,Identity,Manufacturer,Manufacturer,base,Neousys,,,,,manufacturer,Neousys_NRU_120S_datasheet.pdf,1,table,high
+neousys-nru-120s,NRU-120S,Identity,Product Line,Product Line,base,NRU-120S Series,,,,,product_line,Neousys_NRU_120S_datasheet.pdf,2,table,high
+neousys-nru-120s,NRU-120S,Identity,Lifecycle Status,Lifecycle Status,base,EOL,,,,,lifecycle_status,Neousys_NRU_120S_datasheet.pdf,2,table,high
+neousys-nru-120s,NRU-120S,Software,SDK Support,SDK Support,base,JetPack 4.4,,,,,sdk_support,Neousys_NRU_120S_datasheet.pdf,2,table,high
+neousys-nru-120s,NRU-120S,Ecosystem,Marketplace Listings,Marketplace Listings,base,NVIDIA Jetson Marketplace,,,,,marketplace_listings,Neousys_NRU_120S_datasheet.pdf,2,table,high
+neousys-nru-120s,NRU-120S,Ecosystem,Partner Programs,Partner Programs,base,NVIDIA Jetson Partner Network,,,,,partner_programs,Neousys_NRU_120S_datasheet.pdf,2,table,high
+neousys-nru-120s,NRU-120S,Compliance,Certifications,Certifications,base,"CE, FCC Class A, EN 55032, EN 55035, MIL-STD-810G",,,,,certifications,Neousys_NRU_120S_datasheet.pdf,2,table,high
+neousys-nru-120s,NRU-120S,Mechanical,Weight,Weight,base,"2,700 g",2700,,,g,weight_g,Neousys_NRU_120S_datasheet.pdf,2,table,high
+neousys-nru-120s,NRU-120S,Mechanical,Shock Rating,Shock Rating,base,"MIL-STD-810G, Method 516.7, Procedure I",,,,,shock_rating,Neousys_NRU_120S_datasheet.pdf,2,table,high
+neousys-nru-120s,NRU-120S,Mechanical,Dimensions,Dimensions,base,173 × 230 × 66 mm,,,,mm,"dimensions_raw, dim_1_mm, dim_2_mm, dim_3_mm",Neousys_NRU_120S_datasheet.pdf,2,table,high
+neousys-nru-120s,NRU-120S,Mechanical,Mounting Type,Mounting Type,base,Wall mount,,,,,mounting_type,Neousys_NRU_120S_datasheet.pdf,2,table,high
+neousys-nru-120s,NRU-120S,Mechanical,Vibration Rating,Vibration Rating,base,"MIL-STD-810G, Method 514.7, Category 4",,,,,vibration_rating,Neousys_NRU_120S_datasheet.pdf,2,table,high
+neousys-nru-120s,NRU-120S,Performance,Max AI Performance (TOPS),Max AI Performance (TOPS),base,22 TOPS,22,,,TOPS,ai_perf_tops,Neousys_NRU_120S_datasheet.pdf,2,table,high
+neousys-nru-120s,NRU-120S,Performance,AI Performance Basis,AI Performance Basis,base,INT8 TOPS (dense),,,,,ai_perf_basis,Neousys_NRU_120S_datasheet.pdf,2,table,high
+neousys-nru-120s,NRU-120S,Performance,Max FP32 TFLOPS,Max FP32 TFLOPS,base,1.41 TFLOPS,1.41,,,TFLOPS,fp32_tflops,Neousys_NRU_120S_datasheet.pdf,2,table,high
+neousys-nru-120s,NRU-120S,Connectivity,WiFi/Bluetooth,WiFi/Bluetooth,base,Yes,,,,,wifi_bt,Neousys_NRU_120S_datasheet.pdf,2,table,high
+neousys-nru-120s,NRU-120S,Connectivity,Cellular,Cellular,base,4G/LTE,,,,,cellular,Neousys_NRU_120S_datasheet.pdf,2,table,high
+neousys-nru-120s,NRU-120S,Compatibility,Compute Modules,Compute Modules,base,Jetson AGX Xavier 32GB,,,,,compute_modules,Neousys_NRU_120S_datasheet.pdf,2,table,high
+neousys-nru-120s,NRU-120S,Compatibility,Compute Platforms,Compute Platforms,base,NVIDIA Jetson,,,,,compute_platforms,Neousys_NRU_120S_datasheet.pdf,2,table,high
+neousys-nru-120s,NRU-120S,Compatibility,Compute Module Families,Compute Module Families,base,Jetson AGX Xavier,,,,,compute_module_families,Neousys_NRU_120S_datasheet.pdf,2,table,high
+neousys-nru-120s,NRU-120S,Environmental,Humidity Rating,Humidity Rating,base,"10%~90%, non-condensing",,,,,humidity_rating,Neousys_NRU_120S_datasheet.pdf,2,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,PoE,PoE,base,Yes,,,,,has_poe,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,HDMI,HDMI,base,Yes,,,,,has_hdmi,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,mPCIe,mPCIe,base,Yes,,,,,has_mpcie,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,CAN Bus,CAN Bus,base,Yes,,,,,has_can,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,M.2 Slot,M.2 Slot,base,Yes,,,,,has_m2,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,M.2 Slots (Key / Size),M.2 Slots (Key / Size),base,"B-key, M-key",,,,,m2_slots_keys,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,SIM Slot,SIM Slot,base,Yes,,,,,has_sim,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,USB Ports,USB Ports,base,5,5,,,,usb_ports,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,Digital IO,Digital IO,base,Yes,,,,,has_dio,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,Serial COM,Serial COM,base,Yes,,,,,has_serial,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,MIPI Camera Inputs,MIPI Camera Inputs,base,2,2,,,,mipi_camera_inputs,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,PCIe Max Generation,PCIe Max Generation,base,4,4,,,,pcie_max_gen,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,M.2 Slot Count,M.2 Slot Count,base,2,2,,,,m2_slot_count,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,CAN Port Count,CAN Port Count,base,1,1,,,,can_ports,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,Ethernet Ports,Ethernet Ports,base,2,2,,,,ethernet_ports,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,PoE Port Count,PoE Port Count,base,1,1,,,,poe_ports,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,Mini-PCIe Slot Count,Mini-PCIe Slot Count,base,1,1,,,,mini_pcie_slots,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,Digital I/O Channels (Total),Digital I/O Channels (Total),base,8,8,,,,dio_total,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,Serial Port Count,Serial Port Count,base,1,1,,,,serial_ports,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,Max Ethernet Speed,Max Ethernet Speed,base,1GbE,1,,,Gbps,"max_ethernet_raw, max_ethernet_gbps",Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,Digital Input Channels,Digital Input Channels,base,4,4,,,,di_channels,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,I/O,Digital Output Channels,Digital Output Channels,base,4,4,,,,do_channels,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Power,PoE Standard,PoE Standard,base,802.3af,,,,,poe_standard,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Power,Power Input,Power Input,base,12–24 V,,12,24,V,"power_input_min_v, power_input_max_v",Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Memory,Memory,Memory,base,16 GB,16,,,GB,memory_gb,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Storage,Onboard Storage,Onboard Storage,base,128 GB,128,,,GB,onboard_storage_gb,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Thermal,Cooling,Cooling,base,Fanless,,,,,cooling,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Thermal,Max Operating Temp (device),Max Operating Temp (device),base,60 °C,60,,,°C,op_temp_max_c,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Thermal,Min Operating Temp (device),Min Operating Temp (device),base,-20 °C,-20,,,°C,op_temp_min_c,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Thermal,Operating Temp Condition,Operating Temp Condition,base,Requires airflow,,,,,op_temp_condition,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Identity,Manufacturer,Manufacturer,base,Seeed Studio,,,,,manufacturer,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Identity,Product Line,Product Line,base,Seeed reComputer Industrial,,,,,product_line,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,1,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Identity,Lifecycle Status,Lifecycle Status,base,EOL,,,,,lifecycle_status,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,2,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Software,SDK Support,SDK Support,base,JetPack 5.1.3,,,,,sdk_support,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,2,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Ecosystem,Marketplace Listings,Marketplace Listings,base,NVIDIA Jetson Marketplace,,,,,marketplace_listings,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,2,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Ecosystem,Partner Programs,Partner Programs,base,NVIDIA Jetson Partner Network,,,,,partner_programs,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,2,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Compliance,Certifications,Certifications,base,"CE, FCC, KC, REACH, RoHS, UKCA",,,,,certifications,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,2,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Mechanical,Weight,Weight,base,"1,570 g",1570,,,g,weight_g,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,2,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Mechanical,IP Rating,IP Rating,base,IP40,,,,,ip_rating,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,2,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Mechanical,Shock Rating,Shock Rating,base,50G peak acceleration (11 msec),,,,,shock_rating,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,2,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Mechanical,Dimensions,Dimensions,base,155 × 159 × 57 mm,,,,mm,"dimensions_raw, dim_1_mm, dim_2_mm, dim_3_mm",Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,2,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Mechanical,Mounting Type,Mounting Type,base,"Desktop, DIN rail, Wall mount, VESA",,,,,mounting_type,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,2,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Mechanical,Vibration Rating,Vibration Rating,base,"3 Grms @ 5 ~ 500 Hz, random, 1 hr/axis",,,,,vibration_rating,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,2,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Performance,Max AI Performance (TOPS),Max AI Performance (TOPS),base,21 TOPS,21,,,TOPS,ai_perf_tops,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,2,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Performance,Max FP32 TFLOPS,Max FP32 TFLOPS,base,0.845 TFLOPS,0.845,,,TFLOPS,fp32_tflops,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,2,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Connectivity,WiFi/Bluetooth,WiFi/Bluetooth,base,Yes,,,,,wifi_bt,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,2,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Connectivity,Cellular,Cellular,base,5G,,,,,cellular,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,2,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Compatibility,Compute Modules,Compute Modules,base,Jetson Xavier NX 16GB,,,,,compute_modules,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,2,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Compatibility,Compute Platforms,Compute Platforms,base,NVIDIA Jetson,,,,,compute_platforms,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,2,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Compatibility,Compute Module Families,Compute Module Families,base,Jetson Xavier NX,,,,,compute_module_families,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,2,table,high
+seeed-studio-recomputer-industrial-j2012,reComputer Industrial J2012,Environmental,Humidity Rating,Humidity Rating,base,95% @ 40 °C (non-condensing),,,,,humidity_rating,Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf,2,table,high
+vecow-eac-2100,EAC-2100,I/O,PoE,PoE,base,Yes,,,,,has_poe,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,I/O,HDMI,HDMI,base,Yes,,,,,has_hdmi,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,I/O,CAN Bus,CAN Bus,base,Yes,,,,,has_can,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,I/O,M.2 Slot,M.2 Slot,base,Yes,,,,,has_m2,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,I/O,M.2 Slots (Key / Size),M.2 Slots (Key / Size),base,"B-key 3052, E-key 2230, M-key 2280",,,,,m2_slots_keys,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,I/O,SIM Slot,SIM Slot,base,Yes,,,,,has_sim,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,I/O,USB Ports,USB Ports,base,6,6,,,,usb_ports,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,I/O,SD/TF Card,SD/TF Card,base,Yes,,,,,has_sd_card,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,I/O,Serial COM,Serial COM,base,Yes,,,,,has_serial,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,I/O,DisplayPort,DisplayPort,base,Yes,,,,,has_displayport,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,I/O,M.2 Slot Count,M.2 Slot Count,base,3,3,,,,m2_slot_count,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,I/O,CAN Port Count,CAN Port Count,base,1,1,,,,can_ports,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,I/O,Ethernet Ports,Ethernet Ports,base,4,4,,,,ethernet_ports,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,I/O,PoE Port Count,PoE Port Count,base,2,2,,,,poe_ports,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,I/O,Serial Port Count,Serial Port Count,base,2,2,,,,serial_ports,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,I/O,GMSL Camera Inputs,GMSL Camera Inputs,base,4,4,,,,gmsl_camera_inputs,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,I/O,Max Ethernet Speed,Max Ethernet Speed,base,1GbE,1,,,Gbps,"max_ethernet_raw, max_ethernet_gbps",Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,Power,PoE Standard,PoE Standard,base,802.3at,,,,,poe_standard,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,Power,Power Input,Power Input,base,9–50 V,,9,50,V,"power_input_min_v, power_input_max_v",Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,Memory,Memory,Memory,base,8 GB,8,,,GB,memory_gb,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,Storage,Onboard Storage,Onboard Storage,base,16 GB,16,,,GB,onboard_storage_gb,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,Thermal,Cooling,Cooling,base,Fanless,,,,,cooling,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,Thermal,Max Operating Temp (device),Max Operating Temp (device),base,65 °C,65,,,°C,op_temp_max_c,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,Thermal,Min Operating Temp (device),Min Operating Temp (device),base,-20 °C,-20,,,°C,op_temp_min_c,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,Thermal,Operating Temp Condition,Operating Temp Condition,base,Depends on power mode,,,,,op_temp_condition,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,Identity,Manufacturer,Manufacturer,base,Vecow,,,,,manufacturer,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,Identity,Product Line,Product Line,base,Vecow EAC-2000,,,,,product_line,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,Identity,Lifecycle Status,Lifecycle Status,base,Active,,,,,lifecycle_status,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,Ecosystem,Marketplace Listings,Marketplace Listings,base,NVIDIA Jetson Marketplace,,,,,marketplace_listings,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,Ecosystem,Partner Programs,Partner Programs,base,NVIDIA Jetson Partner Network,,,,,partner_programs,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,Compliance,Certifications,Certifications,base,"CE, FCC, EN50155, EN50121-3-2",,,,,certifications,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,Mechanical,Weight,Weight,base,"1,300 g",1300,,,g,weight_g,Vecow_EAC_2100_datasheet.pdf,1,table,high
+vecow-eac-2100,EAC-2100,Mechanical,Shock Rating,Shock Rating,base,"MIL-STD-810G, Method 516.7, Procedure I",,,,,shock_rating,Vecow_EAC_2100_datasheet.pdf,2,table,high
+vecow-eac-2100,EAC-2100,Mechanical,Dimensions,Dimensions,base,106.2 × 150 × 62 mm,,,,mm,"dimensions_raw, dim_1_mm, dim_2_mm, dim_3_mm",Vecow_EAC_2100_datasheet.pdf,2,table,high
+vecow-eac-2100,EAC-2100,Mechanical,Mounting Type,Mounting Type,base,"Wall mount, DIN rail",,,,,mounting_type,Vecow_EAC_2100_datasheet.pdf,2,table,high
+vecow-eac-2100,EAC-2100,Mechanical,Vibration Rating,Vibration Rating,base,"MIL-STD-810G, Method 514.7, Procedure I, Category 4",,,,,vibration_rating,Vecow_EAC_2100_datasheet.pdf,2,table,high
+vecow-eac-2100,EAC-2100,Application,Application Domains,Application Domains,base,railway,,,,,application_domains,Vecow_EAC_2100_datasheet.pdf,2,table,high
+vecow-eac-2100,EAC-2100,Performance,Max AI Performance (TOPS),Max AI Performance (TOPS),base,21 TOPS,21,,,TOPS,ai_perf_tops,Vecow_EAC_2100_datasheet.pdf,2,table,high
+vecow-eac-2100,EAC-2100,Performance,Max FP32 TFLOPS,Max FP32 TFLOPS,base,0.845 TFLOPS,0.845,,,TFLOPS,fp32_tflops,Vecow_EAC_2100_datasheet.pdf,2,table,high
+vecow-eac-2100,EAC-2100,Connectivity,Cellular,Cellular,base,5G,,,,,cellular,Vecow_EAC_2100_datasheet.pdf,2,table,high
+vecow-eac-2100,EAC-2100,Compatibility,Compute Platforms,Compute Platforms,base,NVIDIA Jetson,,,,,compute_platforms,Vecow_EAC_2100_datasheet.pdf,2,table,high
+vecow-eac-2100,EAC-2100,Compatibility,Compute Module Families,Compute Module Families,base,Jetson Xavier NX,,,,,compute_module_families,Vecow_EAC_2100_datasheet.pdf,2,table,high
+vecow-eac-2100,EAC-2100,Environmental,Humidity Rating,Humidity Rating,base,5% ~ 95% non-condensing,,,,,humidity_rating,Vecow_EAC_2100_datasheet.pdf,2,table,high

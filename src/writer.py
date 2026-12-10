@@ -1,6 +1,7 @@
 """openpyxl workbook writer: all sheets, in order, with formatting."""
 from __future__ import annotations
 
+import csv
 import datetime as _dt
 from pathlib import Path
 
@@ -21,7 +22,53 @@ RUN_LOG_COLUMNS = ["file", "sha256", "pages", "rows_extracted", "expected_rows",
                    "strategy_used_per_page", "status", "warnings_count", "run_timestamp", "pipeline_version"]
 
 
-def _write_table(ws, columns: list[str], rows: list[dict], freeze: str = "A2", max_width: int = 60):
+DICT_COLUMNS = ["column", "unit", "type", "description", "products_with_value"]
+
+
+def column_dictionary(cat: Catalog) -> list[dict]:
+    """Rows of the column dictionary (README sheet and Column_Dictionary.csv)."""
+    info = column_info()
+    out = []
+    for col in cat.columns:
+        unit, typ, desc = info.get(col, ("", "text", "Unmapped datasheet attribute, raw text (see QA_Flags)"))
+        n = sum(1 for p in cat.products if p.get(col) is not None and p.get(col) != "")
+        out.append({"column": col, "unit": unit, "type": typ, "description": desc, "products_with_value": n})
+    return out
+
+
+def _csv_cell(v):
+    if v is None:
+        return ""
+    if isinstance(v, bool):
+        return "TRUE" if v else "FALSE"
+    return v
+
+
+def write_agent_csvs(out_dir: Path, cat: Catalog, flags: list[dict]) -> list[Path]:
+    """Write the agent-facing sheets as UTF-8 CSVs (comma-separated, header row,
+    blank = not stated, booleans TRUE/FALSE). Same data as the workbook."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    tables = [
+        ("Products.csv", cat.columns, cat.products),
+        ("Products_Sources.csv", cat.columns, cat.sources),
+        ("Specs_Long.csv", SPECS_LONG_COLUMNS, cat.specs_long),
+        ("Compatibility.csv", COMPAT_COLUMNS, cat.compatibility),
+        ("QA_Flags.csv", QA_COLUMNS, flags),
+        ("Column_Dictionary.csv", DICT_COLUMNS, column_dictionary(cat)),
+    ]
+    written = []
+    for name, columns, rows in tables:
+        path = out_dir / name
+        with path.open("w", encoding="utf-8", newline="") as fh:
+            w = csv.writer(fh, lineterminator="\n")
+            w.writerow(columns)
+            for r in rows:
+                w.writerow([_csv_cell(r.get(c)) for c in columns])
+        written.append(path)
+    return written
+
+
+def _write_table(ws,columns: list[str], rows: list[dict], freeze: str = "A2", max_width: int = 60):
     ws.append(columns)
     for c in ws[1]:
         c.font, c.fill = HEADER_FONT, HEADER_FILL
@@ -51,7 +98,6 @@ def write_workbook(path: Path, cat: Catalog, flags: list[dict], run_log: list[di
     # 1. README
     ws = wb.active
     ws.title = "README"
-    info = column_info()
     intro = [
         ["NVIDIA Jetson / IGX product catalog, built from 20 datasheet PDFs by a deterministic pipeline (no LLM)."],
         [f"Pipeline version {PIPELINE_VERSION}. Run details: see Run_Log."],
@@ -80,13 +126,11 @@ def write_workbook(path: Path, cat: Catalog, flags: list[dict], run_log: list[di
     for row in (4, 16):
         ws.cell(row=row, column=1).font = Font(bold=True, size=12)
     hdr_row = ws.max_row + 1
-    ws.append(["column", "unit", "type", "description", "products_with_value"])
+    ws.append(DICT_COLUMNS)
     for c in ws[hdr_row]:
         c.font, c.fill = HEADER_FONT, HEADER_FILL
-    for col in cat.columns:
-        unit, typ, desc = info.get(col, ("", "text", "Unmapped datasheet attribute, raw text (see QA_Flags)"))
-        n = sum(1 for p in cat.products if p.get(col) is not None and p.get(col) != "")
-        ws.append([col, unit, typ, desc, n])
+    for r in column_dictionary(cat):
+        ws.append([r[c] for c in DICT_COLUMNS])
     ws.column_dimensions["A"].width = 28
     ws.column_dimensions["B"].width = 8
     ws.column_dimensions["C"].width = 8

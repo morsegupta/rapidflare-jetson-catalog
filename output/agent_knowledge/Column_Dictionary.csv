@@ -1,0 +1,99 @@
+column,unit,type,description,products_with_value
+product_id,,text,Slug of the datasheet file name,20
+product_name,,text,Title of the datasheet (largest bold text on page 1); file name if no title,20
+manufacturer,,text,Manufacturer: table row for partners; 'NVIDIA' derived from the file name otherwise,20
+category,,text,System-on-Module / Developer Kit / Board Kit / Partner System (derived),20
+platform,,text,Jetson / IGX (derived from Compute Platforms),20
+product_line,,text,Product line / series. Table row 'Identity / Product Line',5
+lifecycle_status,,text,"Lifecycle status, e.g. Active / EOL. Table row 'Identity / Lifecycle Status'",5
+device_type_raw,,text,Device Type as printed (NVIDIA products only). Table row 'Identity / Device Type',15
+source_file,,text,Datasheet file name,20
+gpu_architecture,,text,GPU architecture. Table row 'Compute / GPU Architecture',15
+gpu_cuda_cores,,int,GPU CUDA cores. Table row 'Compute / GPU CUDA Cores',15
+tensor_cores,,int,Tensor cores (0 is a real stated zero). Table row 'Compute / Tensor Cores',11
+nvdla_engines,,int,NVDLA engines (0 is a real stated zero). Table row 'Compute / NVDLA Engines',10
+cpu_cores,,int,CPU cores. Table row 'Compute / CPU Cores',15
+summary__cpu_model,,text,CPU model(s) named in the summary (regex),9
+ai_perf_tops,TOPS,float,"Max AI performance, INT8 TOPS (basis in ai_perf_basis when stated). Table row 'Performance / Max AI Performance (TOPS)'",15
+ai_perf_tops_super,TOPS,float,"Max AI performance, INT8 TOPS (basis in ai_perf_basis when stated) (Super mode). Table row 'Performance / Max AI Performance (TOPS)'",5
+ai_perf_basis,,text,"Basis of the TOPS figure, e.g. INT8 sparse/dense. Table row 'Performance / AI Performance Basis'",2
+fp4_tflops,TFLOPS,float,"Max FP4 AI performance, TFLOPS. Table row 'Performance / Max FP4 AI Performance (TFLOPS)'",4
+fp32_tflops,TFLOPS,float,"Max FP32 performance, TFLOPS. Table row 'Performance / Max FP32 TFLOPS'",15
+fp32_tflops_super,TFLOPS,float,"Max FP32 performance, TFLOPS (Super mode). Table row 'Performance / Max FP32 TFLOPS'",4
+summary__fp16_perf,,text,"FP16 figure from the summary, verbatim (regex)",2
+memory_gb,GB,float,Memory size. Table row 'Memory / Memory',19
+memory_type,,text,Memory type. Table row 'Memory / Memory Type',15
+memory_bw_gbps,GB/s,float,Memory bandwidth. Table row 'Memory / Memory Bandwidth (GB/s)',14
+memory_bw_gbps_super,GB/s,float,Memory bandwidth (Super mode). Table row 'Memory / Memory Bandwidth (GB/s)',3
+power_min_w,W,float,"Module power envelope (configurable power modes), minimum. Table row 'Power / Power Envelope'",14
+power_max_w,W,float,"Module power envelope (configurable power modes), maximum. Table row 'Power / Power Envelope'",14
+power_super_min_w,W,float,"Module power envelope (configurable power modes) (Super mode), minimum. Table row 'Power / Power Envelope'",4
+power_super_max_w,W,float,"Module power envelope (configurable power modes) (Super mode), maximum. Table row 'Power / Power Envelope'",4
+max_power_consumption_w,W,float,System max power consumption. Table row 'Power / Max Power Consumption',2
+power_input_min_v,V,float,"DC input voltage range, minimum. Table row 'Power / Power Input'",5
+power_input_max_v,V,float,"DC input voltage range, maximum. Table row 'Power / Power Input'",5
+poe_standard,,text,PoE standard. Table row 'Power / PoE Standard',4
+poe_budget_w,W,float,Total PoE power budget. Table row 'Power / PoE Total Power Budget (W)',1
+module_max_ttp_c,°C,float,Module max thermal transfer plate temperature. Table row 'Thermal / Module Max TTP Temperature',7
+module_max_junction_c,°C,float,Module max junction temperature. Table row 'Thermal / Module Max Junction Temperature',5
+op_temp_min_c,°C,float,Device min operating temperature. Table row 'Thermal / Min Operating Temp (device)',6
+op_temp_max_c,°C,float,Device max operating temperature. Table row 'Thermal / Max Operating Temp (device)',6
+op_temp_condition,,text,Conditions on the operating temperature (verbatim). Table row 'Thermal / Operating Temp Condition',4
+cooling,,text,"Cooling, e.g. Fanless. Table row 'Thermal / Cooling'",4
+form_factor,,text,Form factor / module connector. Table row 'Mechanical / Form Factor',12
+dimensions_raw,,text,Dimensions in the order printed (not labelled L/W/H by the datasheet). Table row 'Mechanical / Dimensions',6
+dim_1_mm,mm,float,Dimensions in the order printed (not labelled L/W/H by the datasheet). Table row 'Mechanical / Dimensions',6
+dim_2_mm,mm,float,Dimensions in the order printed (not labelled L/W/H by the datasheet). Table row 'Mechanical / Dimensions',6
+dim_3_mm,mm,float,Dimensions in the order printed (not labelled L/W/H by the datasheet). Table row 'Mechanical / Dimensions',6
+weight_g,g,float,Weight. Table row 'Mechanical / Weight',5
+ip_rating,,text,Ingress protection rating. Table row 'Mechanical / IP Rating',2
+mounting_type,,text,Mounting options (verbatim list). Table row 'Mechanical / Mounting Type',3
+shock_rating,,text,Shock rating (verbatim). Table row 'Mechanical / Shock Rating',5
+vibration_rating,,text,Vibration rating (verbatim). Table row 'Mechanical / Vibration Rating',5
+humidity_rating,,text,Humidity rating (verbatim). Table row 'Environmental / Humidity Rating',4
+ethernet_ports,,int,Ethernet ports. Table row 'I/O / Ethernet Ports',5
+max_ethernet_raw,,text,Fastest Ethernet port. Table row 'I/O / Max Ethernet Speed',7
+max_ethernet_gbps,Gbps,float,Fastest Ethernet port. Table row 'I/O / Max Ethernet Speed',7
+poe_ports,,int,PoE ports. Table row 'I/O / PoE Port Count',4
+usb_ports,,int,USB ports. Table row 'I/O / USB Ports',5
+m2_slot_count,,int,M.2 slots. Table row 'I/O / M.2 Slot Count',4
+m2_slots_keys,,text,M.2 slot keys / sizes (verbatim). Table row 'I/O / M.2 Slots (Key / Size)',4
+mini_pcie_slots,,int,Mini-PCIe slots. Table row 'I/O / Mini-PCIe Slot Count',3
+pcie_max_gen,,int,Highest PCIe generation. Table row 'I/O / PCIe Max Generation',2
+can_ports,,int,CAN ports. Table row 'I/O / CAN Port Count',5
+serial_ports,,int,Serial ports. Table row 'I/O / Serial Port Count',4
+dio_total,,int,"Digital I/O channels, total. Table row 'I/O / Digital I/O Channels (Total)'",4
+di_channels,,int,Digital input channels. Table row 'I/O / Digital Input Channels',2
+do_channels,,int,Digital output channels. Table row 'I/O / Digital Output Channels',2
+mipi_camera_inputs,,int,MIPI CSI camera inputs. Table row 'I/O / MIPI Camera Inputs',2
+gmsl_camera_inputs,,int,GMSL camera inputs. Table row 'I/O / GMSL Camera Inputs',1
+sfp_qsfp_ports,,int,SFP/QSFP cages. Table row 'I/O / SFP/QSFP Ports',1
+drive_bays_2_5in,,int,"2.5"" drive bays. Table row 'Storage / 2.5"" Drive Bays'",1
+has_hdmi,,bool,HDMI output. Table row 'I/O / HDMI',4
+has_displayport,,bool,DisplayPort output. Table row 'I/O / DisplayPort',2
+has_poe,,bool,PoE. Table row 'I/O / PoE',5
+has_can,,bool,CAN bus. Table row 'I/O / CAN Bus',5
+has_m2,,bool,M.2 slot. Table row 'I/O / M.2 Slot',5
+has_mpcie,,bool,Mini-PCIe slot. Table row 'I/O / mPCIe',3
+has_sim,,bool,SIM slot. Table row 'I/O / SIM Slot',5
+has_sd_card,,bool,SD/TF card slot. Table row 'I/O / SD/TF Card',2
+has_dio,,bool,Digital I/O. Table row 'I/O / Digital IO',4
+has_serial,,bool,Serial COM port. Table row 'I/O / Serial COM',4
+onboard_storage_gb,GB,float,Onboard storage. Table row 'Storage / Onboard Storage',5
+wifi_bt,,bool,Wi-Fi / Bluetooth. Table row 'Connectivity / WiFi/Bluetooth',4
+cellular,,text,"Cellular, e.g. 4G/LTE, 5G. Table row 'Connectivity / Cellular'",5
+sdk_support,,text,"Supported SDK, e.g. JetPack version. Table row 'Software / SDK Support'",3
+certifications,,text,Certifications (verbatim list). Table row 'Compliance / Certifications',5
+compute_platforms,,text,"Compute platform, e.g. NVIDIA Jetson. Table row 'Compatibility / Compute Platforms'",20
+compute_module_families,,text,Compatible module families. Table row 'Compatibility / Compute Module Families',20
+compute_modules,,text,Specific compatible / shipped module. Table row 'Compatibility / Compute Modules',3
+marketplace_listings,,text,Marketplace listings. Table row 'Ecosystem / Marketplace Listings',4
+partner_programs,,text,Partner programs. Table row 'Ecosystem / Partner Programs',5
+application_domains,,text,Application domains. Table row 'Application / Application Domains',1
+summary_text,,text,"Summary paragraph under the title, verbatim",20
+summary__price_usd,USD,float,Price from the summary (regex),1
+summary__part_numbers,,text,NVIDIA part numbers (P/N) from the summary (regex),1
+summary__power_note,,text,"Power statement from the summary, verbatim (regex)",1
+summary__lifecycle_until,year,int,Lifecycle end year from the summary (regex),1
+summary__notes_flags,,text,"Notable features named in the summary: ECC, dGPU, functional safety, ... (regex)",5
+extraction_confidence,,text,Worst confidence over the product's table rows: high / medium / low,20
