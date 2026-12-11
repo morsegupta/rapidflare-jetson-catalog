@@ -2,8 +2,6 @@
 
 I'm Moksh Gupta. I'm doing a take-home assignment for Rapidflare (rapidflare.ai), as a Forward Deployed Engineer (FDE) candidate.
 
-What Rapidflare does: it builds AI agents for electronics and industrial companies. The agent answers engineers' and customers' questions from the company's own product datasheets and catalog.
-
 The scenario: Sales wants a pre-sales demo for a prospect called "NVIDIA Marketplace". It sells NVIDIA Jetson modules and partner systems built on them.
 - Their applications engineers spend all day answering the same questions: which product fits a spec, how two products compare, where a value is in the datasheet.
 - Customers find it hard to pick the right product on the website.
